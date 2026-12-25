@@ -1,0 +1,39 @@
+# AI-assisted (Claude), human review required.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "santa-superopt"
+version = "2026"
+description = "SANTA: SMT-Assisted Near-optimal Transformation of Assembly"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Chad Brewbaker" }]
+keywords = ["superoptimizer", "SMT", "SIMD", "NEON", "AVX-512", "WebAssembly", "Lean"]
+requires-python = ">=3.10"
+# both come as wheels for macOS, Linux and Windows; every command that proves needs z3
+dependencies = ["z3-solver>=4.12", "numpy"]
+
+[project.optional-dependencies]
+z3 = ["z3-solver>=4.12"]
+test = ["pytest", "z3-solver>=4.12", "numpy"]
+# santa emu's native backend. unicorn is GPL-2.0-or-later: an opt-in extra that users install, never a default
+# dependency, so santa itself stays MIT (web/unicorn/README.md, License).
+emu = ["unicorn>=2.1", "capstone>=5"]
+# WebAssembly: the wasmtime engine (santa wasm profile, bench races) and zig's C compiler with wasi-libc built in
+wasm = ["wasmtime", "ziglang"]
+
+[project.urls]
+Source = "https://github.com/chadbrewbaker/santa"
+
+[project.scripts]
+santa = "santa.__main__:main"
+
+[tool.setuptools]
+packages = ["santa", "santa.grammars", "santa.toys"]
+
+[tool.setuptools.package-data]
+santa = ["machines/*.json", "machines/*.tsv", "machines/*.sqlite", "timings_probe.c", "cachesim.c", "rules/*.json", "rediscover.json", "santa_bench.h", "mc_runtime.h", "mc_tasks.h", "mc_probe.c", "mc_mpi.c", "metal_emu.h", "hot_rec.c", "bytefn.c", "a64win.c", "qemu_rec.c", "flow.c", "mac_ioreport.c", "mac_kpc/Makefile", "mac_kpc/*.c", "layout_specs/*.json"]
+"santa.toys" = ["expected.json"]

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+_to_delete/
+lean/.lake/
+*.egg-info/
+build/
+dist/
+.venv/
+.DS_Store
+_bundles/
+# GPL-2.0-or-later build output (unicorn and QEMU): made by web/unicorn/build.sh, shipped only by web/build.sh --gpl
+web/unicorn/unicorn.wasm

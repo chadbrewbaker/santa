@@ -1,0 +1,35 @@
+[
+ {
+  "name": "day 1: the input text",
+  "day": 1,
+  "note": "repo_best reads the input once, front to back, with its working state in registers and small constant tables; the only structure that grows with the input is the text",
+  "n": {
+   "byte": 7880
+  },
+  "fields": {
+   "ch": 1
+  },
+  "accesses": [
+   {
+    "fields": [
+     "ch"
+    ],
+    "kind": "seq",
+    "count": 7880
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "byte"
+     ],
+     "fields": [
+      "ch"
+     ]
+    }
+   ]
+  },
+  "measured": "nothing to change: one array read once in order"
+ }
+]

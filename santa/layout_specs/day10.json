@@ -1,0 +1,124 @@
+[
+ {
+  "name": "day 10: the state hash",
+  "day": 10,
+  "note": "HK (8 B keys) and HV (4 B values) as two arrays; hget runs 6,750 times per call (profile), each a probe of HK and, on a hit or insert, HV; capacity 16,384 slots for this search",
+  "n": {
+   "slot": 16384
+  },
+  "fields": {
+   "k": 8,
+   "v": 4
+  },
+  "accesses": [
+   {
+    "fields": [
+     "k",
+     "v"
+    ],
+    "kind": "rand",
+    "count": 6750
+   },
+   {
+    "fields": [
+     "k"
+    ],
+    "kind": "rand",
+    "count": 2000
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "slot"
+     ],
+     "fields": [
+      "k"
+     ]
+    },
+    {
+     "index": [
+      "slot"
+     ],
+     "fields": [
+      "v"
+     ]
+    }
+   ]
+  },
+  "measured": "v15 (key and value side by side): 1.0069x v14 on the M2, 9 of 25 (job 4104): not worth it. Only 6,750 lookups a call; the search's time is in the state expansion"
+ },
+ {
+  "name": "day 10: the bucket queue entries",
+  "day": 10,
+  "note": "qent {u64 s; u32 g}: pushed and popped whole",
+  "n": {
+   "e": 20000
+  },
+  "fields": {
+   "s": 8,
+   "g": 4
+  },
+  "accesses": [
+   {
+    "fields": [
+     "s",
+     "g"
+    ],
+    "kind": "seq",
+    "count": 40000
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "e"
+     ],
+     "fields": [
+      "s",
+      "g"
+     ]
+    }
+   ]
+  },
+  "measured": "no better layout in the closure"
+ },
+ {
+  "name": "day 10: robot step tables",
+  "day": 10,
+  "note": "maze_t.step[t][d]: a broadcast word d reads step[t_r][d] for every robot r, all four words tried per state",
+  "n": {
+   "t": 600,
+   "d": 4
+  },
+  "fields": {
+   "step": 4
+  },
+  "accesses": [
+   {
+    "fields": [
+     "step"
+    ],
+    "kind": "seq",
+    "count": 120000,
+    "along": "d"
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "t",
+      "d"
+     ],
+     "fields": [
+      "step"
+     ]
+    }
+   ]
+  },
+  "measured": "no better layout in the closure"
+ }
+]

@@ -1,0 +1,875 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" role="img" aria-labelledby="t" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Santa's workshop cut open like a doll's house on a snowy night. The roof is a roofline chart, a slope marked memory bound and a flat part marked compute bound, where Santa sits in his sleigh behind three reindeer named search, unique and no-go. The attic is the search space, full of crates marked with instructions. Below, elves search for the shortest program, sort answers onto a nice list and a naughty list, time versions against a floor, and sweep up bits nobody uses. The whole house stands on the proved floor.</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+<rect width="960" height="760" fill="#fff"/>
+<path d="M633.6,53.9 L640.6,53.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M635.3,50.9 L638.8,56.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M638.8,50.9 L635.3,56.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M202,193.5 L211,193.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M204.2,189.6 L208.7,197.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M208.7,189.6 L204.2,197.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M159.9,232.4 L164.9,232.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M161.1,230.2 L163.6,234.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M163.6,230.2 L161.1,234.5" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="486.8" cy="34.9" r="1.3" fill="#000"/>
+<path d="M608.3,34.6 L617.3,34.6" fill="none" stroke="#000" stroke-width="1" />
+<path d="M610.6,30.7 L615.1,38.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M615.1,30.7 L610.6,38.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M814.5,18.5 L823.5,18.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M816.7,14.6 L821.2,22.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M821.2,14.6 L816.7,22.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M734.2,41 L739.2,41" fill="none" stroke="#000" stroke-width="1" />
+<path d="M735.4,38.9 L737.9,43.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M737.9,38.9 L735.4,43.2" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="764.5" cy="65.8" r="1.3" fill="#000"/>
+<path d="M477.8,87.7 L484.8,87.7" fill="none" stroke="#000" stroke-width="1" />
+<path d="M479.6,84.7 L483.1,90.7" fill="none" stroke="#000" stroke-width="1" />
+<path d="M483.1,84.7 L479.6,90.7" fill="none" stroke="#000" stroke-width="1" />
+<path d="M608.1,81.9 L615.1,81.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M609.9,78.9 L613.4,84.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M613.4,78.9 L609.9,84.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M585.8,22.8 L594.8,22.8" fill="none" stroke="#000" stroke-width="1" />
+<path d="M588.1,18.9 L592.6,26.7" fill="none" stroke="#000" stroke-width="1" />
+<path d="M592.6,18.9 L588.1,26.7" fill="none" stroke="#000" stroke-width="1" />
+<path d="M532.3,93.6 L537.3,93.6" fill="none" stroke="#000" stroke-width="1" />
+<path d="M533.5,91.4 L536,95.8" fill="none" stroke="#000" stroke-width="1" />
+<path d="M536,91.4 L533.5,95.8" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="24.2" cy="236.7" r="1.3" fill="#000"/>
+<path d="M662.5,60.3 L671.5,60.3" fill="none" stroke="#000" stroke-width="1" />
+<path d="M664.8,56.4 L669.3,64.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M669.3,56.4 L664.8,64.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M50,256.7 L59,256.7" fill="none" stroke="#000" stroke-width="1" />
+<path d="M52.2,252.8 L56.7,260.6" fill="none" stroke="#000" stroke-width="1" />
+<path d="M56.7,252.8 L52.2,260.6" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="126.8" cy="214.4" r="1.3" fill="#000"/>
+<circle cx="794.4" cy="76" r="1.3" fill="#000"/>
+<path d="M101.1,228.6 L108.1,228.6" fill="none" stroke="#000" stroke-width="1" />
+<path d="M102.8,225.5 L106.3,231.6" fill="none" stroke="#000" stroke-width="1" />
+<path d="M106.3,225.5 L102.8,231.6" fill="none" stroke="#000" stroke-width="1" />
+<path d="M32.1,280.1 L37.1,280.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M33.3,277.9 L35.8,282.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M35.8,277.9 L33.3,282.2" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="90.3" cy="203.4" r="1.3" fill="#000"/>
+<circle cx="127.7" cy="182.2" r="1.3" fill="#000"/>
+<path d="M708.7,89.2 L713.7,89.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M710,87 L712.5,91.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M712.5,87 L710,91.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M151.8,208 L158.8,208" fill="none" stroke="#000" stroke-width="1" />
+<path d="M153.5,204.9 L157,211" fill="none" stroke="#000" stroke-width="1" />
+<path d="M157,204.9 L153.5,211" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="233.8" cy="177.4" r="1.3" fill="#000"/>
+<circle cx="510.9" cy="65" r="1.3" fill="#000"/>
+<circle cx="631.8" cy="99" r="1.3" fill="#000"/>
+<path d="M25.1,208.4 L30.1,208.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M26.3,206.2 L28.8,210.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M28.8,206.2 L26.3,210.5" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="536" cy="52.9" r="1.3" fill="#000"/>
+<circle cx="74.6" cy="159.2" r="1.3" fill="#000"/>
+<circle cx="552.8" cy="35.1" r="1.3" fill="#000"/>
+<path d="M630.3,22 L637.3,22" fill="none" stroke="#000" stroke-width="1" />
+<path d="M632,18.9 L635.5,25" fill="none" stroke="#000" stroke-width="1" />
+<path d="M635.5,18.9 L632,25" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="707.9" cy="53" r="1.3" fill="#000"/>
+<circle cx="193.1" cy="166.9" r="1.3" fill="#000"/>
+<circle cx="301.8" cy="183.9" r="1.3" fill="#000"/>
+<circle cx="806.5" cy="40.2" r="1.3" fill="#000"/>
+<circle cx="15.1" cy="157.9" r="1.3" fill="#000"/>
+<path d="M785.3,15.1 L794.3,15.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M787.6,11.2 L792.1,19" fill="none" stroke="#000" stroke-width="1" />
+<path d="M792.1,11.2 L787.6,19" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="853.3" cy="28" r="1.3" fill="#000"/>
+<circle cx="777" cy="35.9" r="1.3" fill="#000"/>
+<circle cx="588.2" cy="65.4" r="1.3" fill="#000"/>
+<path d="M102.8,154.4 L109.8,154.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M104.6,151.4 L108.1,157.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M108.1,151.4 L104.6,157.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M205.2,230.8 L212.2,230.8" fill="none" stroke="#000" stroke-width="1" />
+<path d="M206.9,227.8 L210.4,233.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M210.4,227.8 L206.9,233.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M34.9,172.9 L41.9,172.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M36.7,169.9 L40.2,175.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M40.2,169.9 L36.7,175.9" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="565.1" cy="88.6" r="1.3" fill="#000"/>
+<circle cx="10.7" cy="185.4" r="1.3" fill="#000"/>
+<path d="M680.9,83.1 L689.9,83.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M683.1,79.2 L687.6,87" fill="none" stroke="#000" stroke-width="1" />
+<path d="M687.6,79.2 L683.1,87" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="182.1" cy="196" r="1.3" fill="#000"/>
+<circle cx="111" cy="268.4" r="1.3" fill="#000"/>
+<path d="M648,79.2 L653,79.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M649.2,77 L651.7,81.3" fill="none" stroke="#000" stroke-width="1" />
+<path d="M651.7,77 L649.2,81.3" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="59.2" cy="216.3" r="1.3" fill="#000"/>
+<path d="M256.1,157.9 L261.1,157.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M257.4,155.8 L259.9,160.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M259.9,155.8 L257.4,160.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M850.3,76.4 L857.3,76.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M852.1,73.3 L855.6,79.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M855.6,73.3 L852.1,79.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M230.6,212 L235.6,212" fill="none" stroke="#000" stroke-width="1" />
+<path d="M231.9,209.8 L234.4,214.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M234.4,209.8 L231.9,214.1" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="144.4" cy="163.9" r="1.3" fill="#000"/>
+<path d="M943.1,75.2 L952.1,75.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M945.3,71.3 L949.8,79.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M949.8,71.3 L945.3,79.1" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="69" cy="285.7" r="1.3" fill="#000"/>
+<circle cx="826.9" cy="70.9" r="1.3" fill="#000"/>
+<path d="M677.4,28.5 L682.4,28.5" fill="none" stroke="#000" stroke-width="1" />
+<path d="M678.7,26.3 L681.2,30.7" fill="none" stroke="#000" stroke-width="1" />
+<path d="M681.2,26.3 L678.7,30.7" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="948.9" cy="43.1" r="1.3" fill="#000"/>
+<path d="M54.3,189.4 L61.3,189.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M56.1,186.4 L59.6,192.4" fill="none" stroke="#000" stroke-width="1" />
+<path d="M59.6,186.4 L56.1,192.4" fill="none" stroke="#000" stroke-width="1" />
+<circle cx="706.3" cy="10.6" r="1.3" fill="#000"/>
+<path d="M261.4,185.8 L268.4,185.8" fill="none" stroke="#000" stroke-width="1" />
+<path d="M263.1,182.7 L266.6,188.8" fill="none" stroke="#000" stroke-width="1" />
+<path d="M266.6,182.7 L263.1,188.8" fill="none" stroke="#000" stroke-width="1" />
+<path d="M893,22 A29,29 0 1 1 874,72 A32,32 0 0 0 893,22 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<text x="38" y="84" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="76" font-weight="bold" text-anchor="start" fill="#000" letter-spacing="2">SANTA</text>
+<text x="41" y="110" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="17.5" font-weight="normal" text-anchor="start" fill="#000" >SMT-Assisted Near-optimal</text>
+<text x="41" y="131" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="17.5" font-weight="normal" text-anchor="start" fill="#000" >Transformation of Assembly</text>
+<path d="M0,640 Q20,628 40,640" fill="none" stroke="#000" stroke-width="2" />
+<path d="M920,640 Q942,626 960,636" fill="none" stroke="#000" stroke-width="2" />
+<rect x="15" y="671" width="4" height="5" fill="#000"/>
+<path d="M4,671 L17,657 L30,671 Z" fill="#fff" stroke="#000" stroke-width="1.4" />
+<path d="M7,662 L17,648 L27,662 Z" fill="#fff" stroke="#000" stroke-width="1.4" />
+<path d="M10,653 L17,639 L24,653 Z" fill="#fff" stroke="#000" stroke-width="1.4" />
+<rect x="941" y="671" width="4" height="5" fill="#000"/>
+<path d="M930,671 L943,657 L956,671 Z" fill="#fff" stroke="#000" stroke-width="1.4" />
+<path d="M933,662 L943,648 L953,662 Z" fill="#fff" stroke="#000" stroke-width="1.4" />
+<path d="M936,653 L943,639 L950,653 Z" fill="#fff" stroke="#000" stroke-width="1.4" />
+<path d="M40,392 L40,366 L330,252 L920,252 L920,392 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="206" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="210" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M206,361 L210,365" stroke="#000" stroke-width="1.1"/>
+<path d="M258,361 L254,365" stroke="#000" stroke-width="1.1"/>
+<path d="M206,392 L210,388" stroke="#000" stroke-width="1.1"/>
+<path d="M258,392 L254,388" stroke="#000" stroke-width="1.1"/>
+<text x="232" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >and</text>
+<rect x="259.6" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="263.6" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M259.6,361 L263.6,365" stroke="#000" stroke-width="1.1"/>
+<path d="M311.6,361 L307.6,365" stroke="#000" stroke-width="1.1"/>
+<path d="M259.6,392 L263.6,388" stroke="#000" stroke-width="1.1"/>
+<path d="M311.6,392 L307.6,388" stroke="#000" stroke-width="1.1"/>
+<text x="285.6" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >umin</text>
+<rect x="313.2" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="317.2" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M313.2,361 L317.2,365" stroke="#000" stroke-width="1.1"/>
+<path d="M365.2,361 L361.2,365" stroke="#000" stroke-width="1.1"/>
+<path d="M313.2,392 L317.2,388" stroke="#000" stroke-width="1.1"/>
+<path d="M365.2,392 L361.2,388" stroke="#000" stroke-width="1.1"/>
+<text x="339.2" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >eor</text>
+<rect x="366.8" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="370.8" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M366.8,361 L370.8,365" stroke="#000" stroke-width="1.1"/>
+<path d="M418.8,361 L414.8,365" stroke="#000" stroke-width="1.1"/>
+<path d="M366.8,392 L370.8,388" stroke="#000" stroke-width="1.1"/>
+<path d="M418.8,392 L414.8,388" stroke="#000" stroke-width="1.1"/>
+<text x="392.8" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >rbit</text>
+<rect x="420.4" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="424.4" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M420.4,361 L424.4,365" stroke="#000" stroke-width="1.1"/>
+<path d="M472.4,361 L468.4,365" stroke="#000" stroke-width="1.1"/>
+<path d="M420.4,392 L424.4,388" stroke="#000" stroke-width="1.1"/>
+<path d="M472.4,392 L468.4,388" stroke="#000" stroke-width="1.1"/>
+<text x="446.4" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >bsl</text>
+<rect x="474" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="478" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M474,361 L478,365" stroke="#000" stroke-width="1.1"/>
+<path d="M526,361 L522,365" stroke="#000" stroke-width="1.1"/>
+<path d="M474,392 L478,388" stroke="#000" stroke-width="1.1"/>
+<path d="M526,392 L522,388" stroke="#000" stroke-width="1.1"/>
+<text x="500" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >udot</text>
+<rect x="527.6" y="361" width="52" height="31" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="531.6" y="365" width="44" height="23" fill="none" stroke="#fff" stroke-width="1.1"/>
+<path d="M527.6,361 L531.6,365" stroke="#fff" stroke-width="1.1"/>
+<path d="M579.6,361 L575.6,365" stroke="#fff" stroke-width="1.1"/>
+<path d="M527.6,392 L531.6,388" stroke="#fff" stroke-width="1.1"/>
+<path d="M579.6,392 L575.6,388" stroke="#fff" stroke-width="1.1"/>
+<text x="553.6" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#fff" >saba</text>
+<rect x="581.2" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="585.2" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M581.2,361 L585.2,365" stroke="#000" stroke-width="1.1"/>
+<path d="M633.2,361 L629.2,365" stroke="#000" stroke-width="1.1"/>
+<path d="M581.2,392 L585.2,388" stroke="#000" stroke-width="1.1"/>
+<path d="M633.2,392 L629.2,388" stroke="#000" stroke-width="1.1"/>
+<text x="607.2" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >clz</text>
+<rect x="634.8" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="638.8" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M634.8,361 L638.8,365" stroke="#000" stroke-width="1.1"/>
+<path d="M686.8,361 L682.8,365" stroke="#000" stroke-width="1.1"/>
+<path d="M634.8,392 L638.8,388" stroke="#000" stroke-width="1.1"/>
+<path d="M686.8,392 L682.8,388" stroke="#000" stroke-width="1.1"/>
+<text x="660.8" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >umax</text>
+<rect x="688.4" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="692.4" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M688.4,361 L692.4,365" stroke="#000" stroke-width="1.1"/>
+<path d="M740.4,361 L736.4,365" stroke="#000" stroke-width="1.1"/>
+<path d="M688.4,392 L692.4,388" stroke="#000" stroke-width="1.1"/>
+<path d="M740.4,392 L736.4,388" stroke="#000" stroke-width="1.1"/>
+<text x="714.4" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >dup</text>
+<rect x="742" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="746" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M742,361 L746,365" stroke="#000" stroke-width="1.1"/>
+<path d="M794,361 L790,365" stroke="#000" stroke-width="1.1"/>
+<path d="M742,392 L746,388" stroke="#000" stroke-width="1.1"/>
+<path d="M794,392 L790,388" stroke="#000" stroke-width="1.1"/>
+<text x="768" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >xtn</text>
+<rect x="795.6" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="799.6" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M795.6,361 L799.6,365" stroke="#000" stroke-width="1.1"/>
+<path d="M847.6,361 L843.6,365" stroke="#000" stroke-width="1.1"/>
+<path d="M795.6,392 L799.6,388" stroke="#000" stroke-width="1.1"/>
+<path d="M847.6,392 L843.6,388" stroke="#000" stroke-width="1.1"/>
+<text x="821.6" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >cmhi</text>
+<rect x="849.2" y="361" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="853.2" y="365" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M849.2,361 L853.2,365" stroke="#000" stroke-width="1.1"/>
+<path d="M901.2,361 L897.2,365" stroke="#000" stroke-width="1.1"/>
+<path d="M849.2,392 L853.2,388" stroke="#000" stroke-width="1.1"/>
+<path d="M901.2,392 L897.2,388" stroke="#000" stroke-width="1.1"/>
+<text x="875.2" y="380.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >tbl</text>
+<rect x="271" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="275" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M271,330 L275,334" stroke="#000" stroke-width="1.1"/>
+<path d="M323,330 L319,334" stroke="#000" stroke-width="1.1"/>
+<path d="M271,361 L275,357" stroke="#000" stroke-width="1.1"/>
+<path d="M323,361 L319,357" stroke="#000" stroke-width="1.1"/>
+<text x="297" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >cnt</text>
+<rect x="324.6" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="328.6" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M324.6,330 L328.6,334" stroke="#000" stroke-width="1.1"/>
+<path d="M376.6,330 L372.6,334" stroke="#000" stroke-width="1.1"/>
+<path d="M324.6,361 L328.6,357" stroke="#000" stroke-width="1.1"/>
+<path d="M376.6,361 L372.6,357" stroke="#000" stroke-width="1.1"/>
+<text x="350.6" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >csel</text>
+<rect x="378.2" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="382.2" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M378.2,330 L382.2,334" stroke="#000" stroke-width="1.1"/>
+<path d="M430.2,330 L426.2,334" stroke="#000" stroke-width="1.1"/>
+<path d="M378.2,361 L382.2,357" stroke="#000" stroke-width="1.1"/>
+<path d="M430.2,361 L426.2,357" stroke="#000" stroke-width="1.1"/>
+<text x="404.2" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >uzp1</text>
+<rect x="431.8" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="435.8" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M431.8,330 L435.8,334" stroke="#000" stroke-width="1.1"/>
+<path d="M483.8,330 L479.8,334" stroke="#000" stroke-width="1.1"/>
+<path d="M431.8,361 L435.8,357" stroke="#000" stroke-width="1.1"/>
+<path d="M483.8,361 L479.8,357" stroke="#000" stroke-width="1.1"/>
+<text x="457.8" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >mla</text>
+<rect x="485.4" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="489.4" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M485.4,330 L489.4,334" stroke="#000" stroke-width="1.1"/>
+<path d="M537.4,330 L533.4,334" stroke="#000" stroke-width="1.1"/>
+<path d="M485.4,361 L489.4,357" stroke="#000" stroke-width="1.1"/>
+<path d="M537.4,361 L533.4,357" stroke="#000" stroke-width="1.1"/>
+<text x="511.4" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >zip2</text>
+<rect x="539" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="543" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M539,330 L543,334" stroke="#000" stroke-width="1.1"/>
+<path d="M591,330 L587,334" stroke="#000" stroke-width="1.1"/>
+<path d="M539,361 L543,357" stroke="#000" stroke-width="1.1"/>
+<path d="M591,361 L587,357" stroke="#000" stroke-width="1.1"/>
+<text x="565" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >ushr</text>
+<rect x="592.6" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="596.6" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M592.6,330 L596.6,334" stroke="#000" stroke-width="1.1"/>
+<path d="M644.6,330 L640.6,334" stroke="#000" stroke-width="1.1"/>
+<path d="M592.6,361 L596.6,357" stroke="#000" stroke-width="1.1"/>
+<path d="M644.6,361 L640.6,357" stroke="#000" stroke-width="1.1"/>
+<text x="618.6" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >cmeq</text>
+<rect x="646.2" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="650.2" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M646.2,330 L650.2,334" stroke="#000" stroke-width="1.1"/>
+<path d="M698.2,330 L694.2,334" stroke="#000" stroke-width="1.1"/>
+<path d="M646.2,361 L650.2,357" stroke="#000" stroke-width="1.1"/>
+<path d="M698.2,361 L694.2,357" stroke="#000" stroke-width="1.1"/>
+<text x="672.2" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >add</text>
+<rect x="699.8" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="703.8" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M699.8,330 L703.8,334" stroke="#000" stroke-width="1.1"/>
+<path d="M751.8,330 L747.8,334" stroke="#000" stroke-width="1.1"/>
+<path d="M699.8,361 L703.8,357" stroke="#000" stroke-width="1.1"/>
+<path d="M751.8,361 L747.8,357" stroke="#000" stroke-width="1.1"/>
+<text x="725.8" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >smull</text>
+<rect x="753.4" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="757.4" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M753.4,330 L757.4,334" stroke="#000" stroke-width="1.1"/>
+<path d="M805.4,330 L801.4,334" stroke="#000" stroke-width="1.1"/>
+<path d="M753.4,361 L757.4,357" stroke="#000" stroke-width="1.1"/>
+<path d="M805.4,361 L801.4,357" stroke="#000" stroke-width="1.1"/>
+<text x="779.4" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >ext</text>
+<rect x="807" y="330" width="52" height="31" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="811" y="334" width="44" height="23" fill="none" stroke="#fff" stroke-width="1.1"/>
+<path d="M807,330 L811,334" stroke="#fff" stroke-width="1.1"/>
+<path d="M859,330 L855,334" stroke="#fff" stroke-width="1.1"/>
+<path d="M807,361 L811,357" stroke="#fff" stroke-width="1.1"/>
+<path d="M859,361 L855,357" stroke="#fff" stroke-width="1.1"/>
+<text x="833" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#fff" >uxtl</text>
+<rect x="860.6" y="330" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="864.6" y="334" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M860.6,330 L864.6,334" stroke="#000" stroke-width="1.1"/>
+<path d="M912.6,330 L908.6,334" stroke="#000" stroke-width="1.1"/>
+<path d="M860.6,361 L864.6,357" stroke="#000" stroke-width="1.1"/>
+<path d="M912.6,361 L908.6,357" stroke="#000" stroke-width="1.1"/>
+<text x="886.6" y="349.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >bcax</text>
+<rect x="333" y="299" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="337" y="303" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M333,299 L337,303" stroke="#000" stroke-width="1.1"/>
+<path d="M385,299 L381,303" stroke="#000" stroke-width="1.1"/>
+<path d="M333,330 L337,326" stroke="#000" stroke-width="1.1"/>
+<path d="M385,330 L381,326" stroke="#000" stroke-width="1.1"/>
+<text x="359" y="318.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >sub</text>
+<rect x="386.6" y="299" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="390.6" y="303" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M386.6,299 L390.6,303" stroke="#000" stroke-width="1.1"/>
+<path d="M438.6,299 L434.6,303" stroke="#000" stroke-width="1.1"/>
+<path d="M386.6,330 L390.6,326" stroke="#000" stroke-width="1.1"/>
+<path d="M438.6,330 L434.6,326" stroke="#000" stroke-width="1.1"/>
+<text x="412.6" y="318.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >orr</text>
+<rect x="440.2" y="299" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="444.2" y="303" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M440.2,299 L444.2,303" stroke="#000" stroke-width="1.1"/>
+<path d="M492.2,299 L488.2,303" stroke="#000" stroke-width="1.1"/>
+<path d="M440.2,330 L444.2,326" stroke="#000" stroke-width="1.1"/>
+<path d="M492.2,330 L488.2,326" stroke="#000" stroke-width="1.1"/>
+<text x="466.2" y="318.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >addp</text>
+<rect x="493.8" y="299" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="497.8" y="303" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M493.8,299 L497.8,303" stroke="#000" stroke-width="1.1"/>
+<path d="M545.8,299 L541.8,303" stroke="#000" stroke-width="1.1"/>
+<path d="M493.8,330 L497.8,326" stroke="#000" stroke-width="1.1"/>
+<path d="M545.8,330 L541.8,326" stroke="#000" stroke-width="1.1"/>
+<text x="519.8" y="318.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >trn1</text>
+<rect x="761.8" y="299" width="52" height="31" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="765.8" y="303" width="44" height="23" fill="none" stroke="#fff" stroke-width="1.1"/>
+<path d="M761.8,299 L765.8,303" stroke="#fff" stroke-width="1.1"/>
+<path d="M813.8,299 L809.8,303" stroke="#fff" stroke-width="1.1"/>
+<path d="M761.8,330 L765.8,326" stroke="#fff" stroke-width="1.1"/>
+<path d="M813.8,330 L809.8,326" stroke="#fff" stroke-width="1.1"/>
+<text x="787.8" y="318.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#fff" >shl</text>
+<rect x="815.4" y="299" width="52" height="31" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="819.4" y="303" width="44" height="23" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M815.4,299 L819.4,303" stroke="#000" stroke-width="1.1"/>
+<path d="M867.4,299 L863.4,303" stroke="#000" stroke-width="1.1"/>
+<path d="M815.4,330 L819.4,326" stroke="#000" stroke-width="1.1"/>
+<path d="M867.4,330 L863.4,326" stroke="#000" stroke-width="1.1"/>
+<text x="841.4" y="318.6" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#000" >ins</text>
+<rect x="556" y="264" width="184" height="28" rx="3" fill="#000" stroke="#000" stroke-width="2" />
+<text x="648" y="283.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" >THE SEARCH SPACE</text>
+<path d="M580,264 L580,253 M716,264 L716,253" fill="none" stroke="#000" stroke-width="1.5" />
+<g transform="translate(796,299) scale(0.8,0.8)">
+<path d="M-14,0 Q-14,-14 0,-14 Q12,-14 16,-4 L20,-2 L16,0 Z" fill="#fff" stroke="#000" stroke-width="1.6" />
+<circle cx="-2" cy="-15" r="5" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<circle cx="13" cy="-7" r="1.4" fill="#000"/>
+<circle cx="20" cy="-2" r="1.4" fill="#000"/>
+<path d="M18,-3 L26,-6 M18,-2 L26,0" fill="none" stroke="#000" stroke-width="0.7" />
+<path d="M-14,-2 Q-26,-2 -24,-12 Q-22,-18 -30,-18" fill="none" stroke="#000" stroke-width="1.4" />
+</g>
+<path d="M24,372.3 L330,252 L936,252" fill="none" stroke="#000" stroke-width="7" />
+<text x="172" y="303.1" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#000" transform="rotate(-21.5,172,303.1)">memory bound</text>
+<text x="440" y="275" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#000" >compute bound</text>
+<rect x="352" y="196" width="42" height="53" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="347" y="188" width="52" height="10" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<circle cx="375" cy="172" r="8" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="392" cy="148" r="11" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="416" cy="121" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="450" cy="88" r="20" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="450" y="92.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#000" >cycles</text>
+<path d="M352,213 L394,213 M352,231 L394,231 M373,198 L373,213 M362,213 L362,231 M384,213 L384,231 M373,231 L373,249" fill="none" stroke="#000" stroke-width="1" />
+<g transform="translate(484,249)">
+<path d="M-22,-26 L-24,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M-22,-26 L-24,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="-27" y="-5" width="6" height="5" fill="#000"/>
+<path d="M-14,-26 L-16,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M-14,-26 L-16,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="-19" y="-5" width="6" height="5" fill="#000"/>
+<path d="M16,-26 L14,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M16,-26 L14,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="11" y="-5" width="6" height="5" fill="#000"/>
+<path d="M24,-26 L22,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M24,-26 L22,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="19" y="-5" width="6" height="5" fill="#000"/>
+<path d="M31,-42 Q40,-50 38,-40 Q36,-36 30,-37 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-20,-46 L-31,-68 L-20,-74 L-9,-48 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-29" y="-49" width="61" height="25" rx="12" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-23,-78 Q-19,-88 -27,-94 M-22,-85 Q-15,-88 -14,-95 M-34,-77 Q-34,-88 -43,-90 M-36,-84 Q-32,-92 -36,-99" fill="none" stroke="#000" stroke-width="2" />
+<path d="M-20,-76 L-11,-82 L-15,-71 Z" fill="#fff" stroke="#000" stroke-width="1.6" />
+<path d="M-20,-78 Q-30,-82 -38,-75 L-50,-66 Q-53,-59 -45,-58 L-31,-61 Q-19,-64 -20,-78 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="-50" cy="-63" r="3.6" fill="#000" stroke="#000" stroke-width="1"/>
+<circle cx="-33" cy="-72" r="1.9" fill="#000"/>
+<path d="M-27,-57 L-13,-63" fill="none" stroke="#000" stroke-width="5" />
+<circle cx="-22" cy="-55" r="2.6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M-15,-49 L20,-49 L22,-22 L16,-26 L10,-22 L4,-26 L-2,-22 L-8,-26 L-14,-22 Z" fill="#000" stroke="#000" stroke-width="1.5" />
+<text x="3" y="-33" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#fff" >SEARCH</text>
+</g>
+<g transform="translate(572,249)">
+<path d="M-22,-26 L-24,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M-22,-26 L-24,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="-27" y="-5" width="6" height="5" fill="#000"/>
+<path d="M-14,-26 L-16,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M-14,-26 L-16,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="-19" y="-5" width="6" height="5" fill="#000"/>
+<path d="M16,-26 L14,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M16,-26 L14,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="11" y="-5" width="6" height="5" fill="#000"/>
+<path d="M24,-26 L22,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M24,-26 L22,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="19" y="-5" width="6" height="5" fill="#000"/>
+<path d="M31,-42 Q40,-50 38,-40 Q36,-36 30,-37 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-20,-46 L-31,-68 L-20,-74 L-9,-48 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-29" y="-49" width="61" height="25" rx="12" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-23,-78 Q-19,-88 -27,-94 M-22,-85 Q-15,-88 -14,-95 M-34,-77 Q-34,-88 -43,-90 M-36,-84 Q-32,-92 -36,-99" fill="none" stroke="#000" stroke-width="2" />
+<path d="M-20,-76 L-11,-82 L-15,-71 Z" fill="#fff" stroke="#000" stroke-width="1.6" />
+<path d="M-20,-78 Q-30,-82 -38,-75 L-50,-66 Q-53,-59 -45,-58 L-31,-61 Q-19,-64 -20,-78 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="-50" cy="-63" r="3.6" fill="#000" stroke="#000" stroke-width="1"/>
+<circle cx="-33" cy="-72" r="1.9" fill="#000"/>
+<path d="M-27,-57 L-13,-63" fill="none" stroke="#000" stroke-width="5" />
+<circle cx="-22" cy="-55" r="2.6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M-15,-49 L20,-49 L22,-22 L16,-26 L10,-22 L4,-26 L-2,-22 L-8,-26 L-14,-22 Z" fill="#000" stroke="#000" stroke-width="1.5" />
+<text x="3" y="-33" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#fff" >UNIQUE</text>
+</g>
+<g transform="translate(660,249)">
+<path d="M-22,-26 L-24,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M-22,-26 L-24,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="-27" y="-5" width="6" height="5" fill="#000"/>
+<path d="M-14,-26 L-16,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M-14,-26 L-16,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="-19" y="-5" width="6" height="5" fill="#000"/>
+<path d="M16,-26 L14,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M16,-26 L14,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="11" y="-5" width="6" height="5" fill="#000"/>
+<path d="M24,-26 L22,-4" fill="none" stroke="#000" stroke-width="5" />
+<path d="M24,-26 L22,-5" stroke="#fff" stroke-width="1.6"/>
+<rect x="19" y="-5" width="6" height="5" fill="#000"/>
+<path d="M31,-42 Q40,-50 38,-40 Q36,-36 30,-37 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-20,-46 L-31,-68 L-20,-74 L-9,-48 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-29" y="-49" width="61" height="25" rx="12" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-23,-78 Q-19,-88 -27,-94 M-22,-85 Q-15,-88 -14,-95 M-34,-77 Q-34,-88 -43,-90 M-36,-84 Q-32,-92 -36,-99" fill="none" stroke="#000" stroke-width="2" />
+<path d="M-20,-76 L-11,-82 L-15,-71 Z" fill="#fff" stroke="#000" stroke-width="1.6" />
+<path d="M-20,-78 Q-30,-82 -38,-75 L-50,-66 Q-53,-59 -45,-58 L-31,-61 Q-19,-64 -20,-78 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="-50" cy="-63" r="3.6" fill="#000" stroke="#000" stroke-width="1"/>
+<circle cx="-33" cy="-72" r="1.9" fill="#000"/>
+<path d="M-27,-57 L-13,-63" fill="none" stroke="#000" stroke-width="5" />
+<circle cx="-22" cy="-55" r="2.6" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<path d="M-15,-49 L20,-49 L22,-22 L16,-26 L10,-22 L4,-26 L-2,-22 L-8,-26 L-14,-22 Z" fill="#000" stroke="#000" stroke-width="1.5" />
+<text x="3" y="-33" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#fff" >NO-GO</text>
+</g>
+<path d="M462,193 Q505,184 541,192 M550,193 Q593,184 629,192 M638,193 Q690,182 748,190" fill="none" stroke="#000" stroke-width="1.5" />
+<g transform="translate(812,249)">
+<g transform="translate(3,6)">
+<path d="M34,-54 Q26,-104 52,-112 L68,-112 Q98,-100 90,-52 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M50,-112 Q60,-104 70,-112 Q76,-122 66,-119 Q60,-124 54,-119 Q44,-122 50,-112 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M49,-111 L71,-111" fill="none" stroke="#000" stroke-width="4" />
+<text x="64" y="-81" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11" font-weight="bold" text-anchor="middle" fill="#000" >short</text>
+<text x="64" y="-68" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="10" font-weight="bold" text-anchor="middle" fill="#000" >programs</text>
+</g>
+<path d="M-24,-46 Q-24,-92 2,-94 Q30,-92 32,-46 Z" fill="#000" stroke="#000" stroke-width="2" />
+<path d="M-2,-92 L6,-92 L9,-46 L-1,-46 Z" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-23,-62 L31,-62" stroke="#fff" stroke-width="7"/>
+<path d="M-24,-65.5 L32,-65.5 M-24,-58.5 L32,-58.5" fill="none" stroke="#000" stroke-width="1.2" />
+<rect x="-3" y="-67" width="14" height="10" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-14,-84 Q-34,-78 -52,-64" fill="#000" stroke="#000" stroke-width="13" />
+<circle cx="-55" cy="-62" r="6.5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M22,-84 Q40,-98 37,-128" fill="none" stroke="#000" stroke-width="13" />
+<path d="M30,-126 L44,-126" stroke="#fff" stroke-width="7"/>
+<path d="M29,-130 L45,-130 M29,-122 L45,-122" fill="none" stroke="#000" stroke-width="1.2" />
+<circle cx="37" cy="-138" r="7" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="2" cy="-112" r="18" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-16,-112 Q-22,-82 0,-74 Q26,-82 20,-112 Q12,-104 2,-107 Q-8,-104 -16,-112 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-8,-98 Q-9,-88 -4,-82 M10,-98 Q11,-88 6,-82 M1,-96 L1,-84" fill="none" stroke="#000" stroke-width="1" />
+<path d="M1,-105 Q-12,-108 -15,-100 Q-6,-98 1,-103 Q8,-98 18,-100 Q14,-108 1,-105 Z" fill="#fff" stroke="#000" stroke-width="1.6" />
+<circle cx="0" cy="-109" r="3.6" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="-7" cy="-112.5" r="2.1" fill="#000"/>
+<circle cx="7" cy="-112.5" r="2.1" fill="#000"/>
+<path d="M20,-122 Q15,-150 -20,-150 Q-40,-148 -46,-128 Q-31,-139 -22,-133 Q-17,-128 -15,-122 Z" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="-19" y="-127" width="42" height="10" rx="5" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="-47" cy="-124" r="7" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-58,-60 Q-70,-62 -70,-50 Q-68,-24 -40,-20 L78,-20 Q96,-24 96,-62 Q86,-46 62,-48 L-30,-46 Q-52,-46 -58,-60 Z" fill="#fff" stroke="#000" stroke-width="3" />
+<text x="14" y="-28.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#000" >S A N T A</text>
+<path d="M-34,-20 L-34,-5 M20,-20 L20,-5 M66,-20 L66,-5" fill="none" stroke="#000" stroke-width="3" />
+<path d="M-72,-16 Q-66,-4 -50,-4 L92,-4" fill="none" stroke="#000" stroke-width="4" />
+</g>
+<rect x="40" y="392" width="880" height="284" rx="0" fill="#fff" stroke="#000" stroke-width="2.5" />
+<path d="M260,392 L260,676" fill="none" stroke="#000" stroke-width="5" />
+<path d="M480,392 L480,676" fill="none" stroke="#000" stroke-width="5" />
+<path d="M700,392 L700,676" fill="none" stroke="#000" stroke-width="5" />
+<path d="M40,392 L920,392" fill="none" stroke="#000" stroke-width="5" />
+<rect x="52" y="403" width="196" height="24" rx="3" fill="#000" stroke="#000" stroke-width="2" />
+<text x="62" y="420" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#fff" >SEARCH</text>
+<text x="239" y="419.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="normal" text-anchor="end" fill="#fff" >santa search</text>
+<rect x="272" y="403" width="196" height="24" rx="3" fill="#000" stroke="#000" stroke-width="2" />
+<text x="282" y="420" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#fff" >PROVE</text>
+<text x="459" y="419.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="normal" text-anchor="end" fill="#fff" >santa equiv</text>
+<rect x="492" y="403" width="196" height="24" rx="3" fill="#000" stroke="#000" stroke-width="2" />
+<text x="502" y="420" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#fff" >MEASURE</text>
+<text x="679" y="419.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="normal" text-anchor="end" fill="#fff" >santa bench</text>
+<rect x="712" y="403" width="196" height="24" rx="3" fill="#000" stroke="#000" stroke-width="2" />
+<text x="722" y="420" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#fff" >SWEEP</text>
+<text x="899" y="419.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="11.5" font-weight="normal" text-anchor="end" fill="#fff" >santa bits</text>
+<path d="M96,392 L96,372 L140,372 L140,392" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M82,365 L154,365 L140,378 L96,378 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="56" y="446" width="116" height="130" rx="4" fill="#fff" stroke="#000" stroke-width="2.5" />
+<rect x="66" y="456" width="96" height="66" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<text x="76" y="473" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#fff" >1 op</text>
+<text x="152" y="473" font-family="DejaVu Sans, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#fff" >✗</text>
+<text x="76" y="492" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#fff" >2 ops</text>
+<text x="152" y="492" font-family="DejaVu Sans, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#fff" >✗</text>
+<text x="76" y="511" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13" font-weight="bold" text-anchor="start" fill="#fff" >3 ops</text>
+<text x="152" y="511" font-family="DejaVu Sans, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#fff" >✓</text>
+<circle cx="76" cy="536" r="4.6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="95" cy="536" r="4.6" fill="#000" stroke="#000" stroke-width="2"/>
+<circle cx="114" cy="536" r="4.6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="133" cy="536" r="4.6" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="152" cy="536" r="4.6" fill="#000" stroke="#000" stroke-width="2"/>
+<rect x="70" y="550" width="88" height="26" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<path d="M66,446 L66,438 L162,438 L162,446" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="48" y="604" width="150" height="13" rx="6.5" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="56" cy="610.5" r="3.4" fill="#000" stroke="#000" stroke-width="1"/>
+<circle cx="82.8" cy="610.5" r="3.4" fill="#000" stroke="#000" stroke-width="1"/>
+<circle cx="109.6" cy="610.5" r="3.4" fill="#000" stroke="#000" stroke-width="1"/>
+<circle cx="136.4" cy="610.5" r="3.4" fill="#000" stroke="#000" stroke-width="1"/>
+<circle cx="163.2" cy="610.5" r="3.4" fill="#000" stroke="#000" stroke-width="1"/>
+<circle cx="190" cy="610.5" r="3.4" fill="#000" stroke="#000" stroke-width="1"/>
+<path d="M62,617 L62,676 M186,617 L186,676" fill="none" stroke="#000" stroke-width="3" />
+<rect x="58" y="576" width="40" height="28" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="62" y="580" width="32" height="20" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M58,576 L62,580" stroke="#000" stroke-width="1.1"/>
+<path d="M98,576 L94,580" stroke="#000" stroke-width="1.1"/>
+<path d="M58,604 L62,600" stroke="#000" stroke-width="1.1"/>
+<path d="M98,604 L94,600" stroke="#000" stroke-width="1.1"/>
+<text x="78" y="594.3" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#000" >mul</text>
+<rect x="102" y="576" width="40" height="28" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="106" y="580" width="32" height="20" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M102,576 L106,580" stroke="#000" stroke-width="1.1"/>
+<path d="M142,576 L138,580" stroke="#000" stroke-width="1.1"/>
+<path d="M102,604 L106,600" stroke="#000" stroke-width="1.1"/>
+<path d="M142,604 L138,600" stroke="#000" stroke-width="1.1"/>
+<text x="122" y="594.3" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#000" >add</text>
+<rect x="146" y="576" width="40" height="28" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="150" y="580" width="32" height="20" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M146,576 L150,580" stroke="#000" stroke-width="1.1"/>
+<path d="M186,576 L182,580" stroke="#000" stroke-width="1.1"/>
+<path d="M146,604 L150,600" stroke="#000" stroke-width="1.1"/>
+<path d="M186,604 L182,600" stroke="#000" stroke-width="1.1"/>
+<text x="166" y="594.3" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#000" >shr</text>
+<g transform="translate(222,672) scale(1.0,1.0)">
+<path d="M-14,-2 L-2,-2 Q-11,-2 -9,-9 Q-11,-6 -12,-8 L-14,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<path d="M2,-2 L14,-2 Q23,-2 25,-9 Q19,-6 12,-8 L2,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="-12" y="-15" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="4" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-15" width="8" height="3.5" fill="#000"/>
+<path d="M-13,-60 Q-25,-75 -29,-90" fill="none" stroke="#000" stroke-width="9" />
+<path d="M-13,-60 Q-25,-75 -29,-90" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="-29" cy="-90" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M13,-60 Q20.5,-53 20,-46" fill="none" stroke="#000" stroke-width="9" />
+<path d="M13,-60 Q20.5,-53 20,-46" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="20" cy="-46" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-13,-64 L13,-64 L22,-24 L16.5,-18 L11,-24 L5.5,-18 L0,-24 L-5.5,-18 L-11,-24 L-16.5,-18 L-22,-24 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-17.5" y="-44" width="35" height="6" fill="#000"/>
+<rect x="-4" y="-45.5" width="8" height="9" rx="0" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-14,-64 L-9,-58 L-4,-63 L0,-57 L4,-63 L9,-58 L14,-64 Z" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-12,-82 L-27,-91 L-12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M12,-82 L27,-91 L12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="0" cy="-78" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="-3" cy="-80" r="2" fill="#000"/>
+<circle cx="7" cy="-80" r="2" fill="#000"/>
+<circle cx="1.5" cy="-76" r="1.8" fill="#000"/>
+<path d="M-5,-72 Q1,-64 7,-72 Z" fill="#000" stroke="#000" stroke-width="1.2" />
+<clipPath id="hat1"><path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z"/></clipPath>
+<path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<g clip-path="url(#hat1)"><rect x="-40" y="-120" width="80" height="5" fill="#000" transform="rotate(-12,0,-120)"/><rect x="-40" y="-110" width="80" height="5" fill="#000" transform="rotate(-12,0,-110)"/><rect x="-40" y="-100" width="80" height="5" fill="#000" transform="rotate(-12,0,-100)"/></g>
+<path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z" fill="none" stroke="#000" stroke-width="2" />
+<rect x="-17" y="-93" width="34" height="8" rx="4" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="22" cy="-124" r="5.5" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<path d="M208,514.2 L216,536 L224,514.2" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="179" y="470" width="75" height="45.2" rx="17" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M209,515.2 L223,515.2" stroke="#fff" stroke-width="3"/>
+<text x="216.5" y="488.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000" >Three</text>
+<text x="216.5" y="504.1" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000" >will do!</text>
+<rect x="276" y="450" width="84" height="88" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="270" y="443" width="96" height="10" rx="5" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="270" y="534" width="96" height="10" rx="5" fill="#fff" stroke="#000" stroke-width="2" />
+<text x="318" y="471" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#000" >NICE</text>
+<rect x="380" y="450" width="84" height="88" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="374" y="443" width="96" height="10" rx="5" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="374" y="534" width="96" height="10" rx="5" fill="#fff" stroke="#000" stroke-width="2" />
+<text x="422" y="471" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#fff" >NAUGHTY</text>
+<text x="288" y="487" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" fill="#000" >v2</text>
+<text x="350" y="487" font-family="DejaVu Sans, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#000" >✓</text>
+<text x="288" y="504" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" fill="#000" >v5</text>
+<text x="350" y="504" font-family="DejaVu Sans, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#000" >✓</text>
+<text x="288" y="521" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="normal" text-anchor="start" fill="#000" >v9</text>
+<text x="350" y="521" font-family="DejaVu Sans, Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#000" >✓</text>
+<text x="422" y="487" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#fff" >x = 0xFF</text>
+<text x="422" y="504" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#fff" >x = 0x80</text>
+<text x="422" y="521" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#fff" >x = 0</text>
+<g transform="translate(306,672) scale(0.95,0.95)">
+<path d="M-14,-2 L-2,-2 Q-11,-2 -9,-9 Q-11,-6 -12,-8 L-14,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<path d="M2,-2 L14,-2 Q23,-2 25,-9 Q19,-6 12,-8 L2,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="-12" y="-15" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="4" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-15" width="8" height="3.5" fill="#000"/>
+<path d="M-13,-60 Q-21.5,-52 -22,-44" fill="none" stroke="#000" stroke-width="9" />
+<path d="M-13,-60 Q-21.5,-52 -22,-44" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="-22" cy="-44" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M13,-60 Q29.5,-70 38,-80" fill="none" stroke="#000" stroke-width="9" />
+<path d="M13,-60 Q29.5,-70 38,-80" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="38" cy="-80" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-13,-64 L13,-64 L22,-24 L16.5,-18 L11,-24 L5.5,-18 L0,-24 L-5.5,-18 L-11,-24 L-16.5,-18 L-22,-24 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-17.5" y="-44" width="35" height="6" fill="#000"/>
+<rect x="-4" y="-45.5" width="8" height="9" rx="0" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-14,-64 L-9,-58 L-4,-63 L0,-57 L4,-63 L9,-58 L14,-64 Z" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-12,-82 L-27,-91 L-12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M12,-82 L27,-91 L12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="0" cy="-78" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="-3" cy="-80" r="2" fill="#000"/>
+<circle cx="7" cy="-80" r="2" fill="#000"/>
+<circle cx="1.5" cy="-76" r="1.8" fill="#000"/>
+<ellipse cx="1.5" cy="-69.5" rx="2.6" ry="3.2" fill="#000"/>
+<path d="M-5,-85 Q-2,-88 1,-86 M5,-86 Q8,-88 11,-85" fill="none" stroke="#000" stroke-width="1.5" />
+<clipPath id="hat2"><path d="M-14,-89 Q-8,-112 -22,-124 Q6,-108 14,-89 Z"/></clipPath>
+<path d="M-14,-89 Q-8,-112 -22,-124 Q6,-108 14,-89 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<g clip-path="url(#hat2)"><rect x="-40" y="-120" width="80" height="5" fill="#000" transform="rotate(12,0,-120)"/><rect x="-40" y="-110" width="80" height="5" fill="#000" transform="rotate(12,0,-110)"/><rect x="-40" y="-100" width="80" height="5" fill="#000" transform="rotate(12,0,-100)"/></g>
+<path d="M-14,-89 Q-8,-112 -22,-124 Q6,-108 14,-89 Z" fill="none" stroke="#000" stroke-width="2" />
+<rect x="-17" y="-93" width="34" height="8" rx="4" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="-22" cy="-124" r="5.5" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<circle cx="357" cy="578" r="15" fill="#fff" stroke="#000" stroke-width="3.5"/>
+<path d="M346,588 L341,594" fill="none" stroke="#000" stroke-width="6" />
+<text x="357" y="583" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" >x</text>
+<rect x="392" y="645" width="58" height="27" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="396" y="649" width="50" height="19" fill="none" stroke="#000" stroke-width="1.1"/>
+<path d="M392,645 L396,649" stroke="#000" stroke-width="1.1"/>
+<path d="M450,645 L446,649" stroke="#000" stroke-width="1.1"/>
+<path d="M392,672 L396,668" stroke="#000" stroke-width="1.1"/>
+<path d="M450,672 L446,668" stroke="#000" stroke-width="1.1"/>
+<text x="421" y="663.5" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" >z3</text>
+<rect x="400" y="618" width="42" height="27" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="404" y="622" width="34" height="19" fill="none" stroke="#fff" stroke-width="1.1"/>
+<path d="M400,618 L404,622" stroke="#fff" stroke-width="1.1"/>
+<path d="M442,618 L438,622" stroke="#fff" stroke-width="1.1"/>
+<path d="M400,645 L404,641" stroke="#fff" stroke-width="1.1"/>
+<path d="M442,645 L438,641" stroke="#fff" stroke-width="1.1"/>
+<text x="421" y="635.8" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="12" font-weight="bold" text-anchor="middle" fill="#fff" >v7</text>
+<path d="M398,586.6 L362,610 L414,586.6" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="382" y="558" width="90" height="29.6" rx="17" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M399,587.6 L413,587.6" stroke="#fff" stroke-width="3"/>
+<text x="427" y="576.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000" >Caught one!</text>
+<rect x="496" y="446" width="188" height="104" rx="3" fill="#000" stroke="#000" stroke-width="2.5" />
+<rect x="514" y="454" width="21" height="80" fill="#fff"/>
+<text x="524.5" y="545" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="normal" text-anchor="middle" fill="#fff" >v1</text>
+<rect x="546" y="481" width="21" height="53" fill="#fff"/>
+<text x="556.5" y="545" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="normal" text-anchor="middle" fill="#fff" >v2</text>
+<rect x="578" y="499" width="21" height="35" fill="#fff"/>
+<text x="588.5" y="545" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="normal" text-anchor="middle" fill="#fff" >v3</text>
+<rect x="610" y="513" width="21" height="21" fill="#fff"/>
+<text x="620.5" y="545" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="normal" text-anchor="middle" fill="#fff" >v4</text>
+<path d="M508,518 L676,518" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="675" y="512" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#fff" >floor</text>
+<g transform="translate(546,672) scale(0.92,0.92)">
+<path d="M-14,-2 L-2,-2 Q-11,-2 -9,-9 Q-11,-6 -12,-8 L-14,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<path d="M2,-2 L14,-2 Q23,-2 25,-9 Q19,-6 12,-8 L2,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="-12" y="-15" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="4" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-15" width="8" height="3.5" fill="#000"/>
+<path d="M-13,-60 Q-28.5,-71 -36,-82" fill="none" stroke="#000" stroke-width="9" />
+<path d="M-13,-60 Q-28.5,-71 -36,-82" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="-36" cy="-82" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M13,-60 Q28.5,-63 36,-66" fill="none" stroke="#000" stroke-width="9" />
+<path d="M13,-60 Q28.5,-63 36,-66" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="36" cy="-66" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-13,-64 L13,-64 L22,-24 L16.5,-18 L11,-24 L5.5,-18 L0,-24 L-5.5,-18 L-11,-24 L-16.5,-18 L-22,-24 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-17.5" y="-44" width="35" height="6" fill="#000"/>
+<rect x="-4" y="-45.5" width="8" height="9" rx="0" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-14,-64 L-9,-58 L-4,-63 L0,-57 L4,-63 L9,-58 L14,-64 Z" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-12,-82 L-27,-91 L-12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M12,-82 L27,-91 L12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="0" cy="-78" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="-3" cy="-80" r="2" fill="#000"/>
+<circle cx="7" cy="-80" r="2" fill="#000"/>
+<circle cx="1.5" cy="-76" r="1.8" fill="#000"/>
+<path d="M-5,-72 Q1,-64 7,-72 Z" fill="#000" stroke="#000" stroke-width="1.2" />
+<clipPath id="hat3"><path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z"/></clipPath>
+<path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<g clip-path="url(#hat3)"><rect x="-40" y="-120" width="80" height="5" fill="#000" transform="rotate(-12,0,-120)"/><rect x="-40" y="-110" width="80" height="5" fill="#000" transform="rotate(-12,0,-110)"/><rect x="-40" y="-100" width="80" height="5" fill="#000" transform="rotate(-12,0,-100)"/></g>
+<path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z" fill="none" stroke="#000" stroke-width="2" />
+<rect x="-17" y="-93" width="34" height="8" rx="4" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="22" cy="-124" r="5.5" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<circle cx="592" cy="606" r="19" fill="#fff" stroke="#000" stroke-width="3"/>
+<rect x="588" y="580" width="8" height="7" rx="0" fill="#000" stroke="#000" stroke-width="1.5" />
+<path d="M592,606 L592,593 M592,606 L601,610" fill="none" stroke="#000" stroke-width="2.2" />
+<path d="M606,606 L608,606" fill="none" stroke="#000" stroke-width="1" />
+<path d="M604.1,613 L605.9,614" fill="none" stroke="#000" stroke-width="1" />
+<path d="M599,618.1 L600,619.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M592,620 L592,622" fill="none" stroke="#000" stroke-width="1" />
+<path d="M585,618.1 L584,619.9" fill="none" stroke="#000" stroke-width="1" />
+<path d="M579.9,613 L578.1,614" fill="none" stroke="#000" stroke-width="1" />
+<path d="M578,606 L576,606" fill="none" stroke="#000" stroke-width="1" />
+<path d="M579.9,599 L578.1,598" fill="none" stroke="#000" stroke-width="1" />
+<path d="M585,593.9 L584,592.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M592,592 L592,590" fill="none" stroke="#000" stroke-width="1" />
+<path d="M599,593.9 L600,592.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M604.1,599 L605.9,598" fill="none" stroke="#000" stroke-width="1" />
+<g transform="translate(652,672) scale(0.82,0.82)">
+<path d="M-14,-2 L-2,-2 Q-11,-2 -9,-9 Q-11,-6 -12,-8 L-14,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<path d="M2,-2 L14,-2 Q23,-2 25,-9 Q19,-6 12,-8 L2,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="-12" y="-15" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="4" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-15" width="8" height="3.5" fill="#000"/>
+<path d="M-13,-60 Q-20.5,-53 -20,-46" fill="none" stroke="#000" stroke-width="9" />
+<path d="M-13,-60 Q-20.5,-53 -20,-46" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="-20" cy="-46" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M13,-60 Q19.5,-53 18,-46" fill="none" stroke="#000" stroke-width="9" />
+<path d="M13,-60 Q19.5,-53 18,-46" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="18" cy="-46" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-13,-64 L13,-64 L22,-24 L16.5,-18 L11,-24 L5.5,-18 L0,-24 L-5.5,-18 L-11,-24 L-16.5,-18 L-22,-24 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-17.5" y="-44" width="35" height="6" fill="#000"/>
+<rect x="-4" y="-45.5" width="8" height="9" rx="0" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-14,-64 L-9,-58 L-4,-63 L0,-57 L4,-63 L9,-58 L14,-64 Z" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-12,-82 L-27,-91 L-12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M12,-82 L27,-91 L12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="0" cy="-78" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-13,-74 Q-14,-52 0,-48 Q14,-52 13,-74 Q6,-68 0,-70 Q-6,-68 -13,-74 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M-6,-66 Q-7,-58 -3,-54 M5,-66 Q6,-58 2,-54" fill="none" stroke="#000" stroke-width="1" />
+<path d="M-6,-80 L-1,-80 M4,-80 L9,-80" fill="none" stroke="#000" stroke-width="2" />
+<path d="M-7,-84 Q-3,-86 0,-84 M3,-84 Q7,-86 10,-84" fill="none" stroke="#000" stroke-width="2" />
+<clipPath id="hat4"><path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z"/></clipPath>
+<path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<g clip-path="url(#hat4)"><rect x="-40" y="-120" width="80" height="5" fill="#000" transform="rotate(-12,0,-120)"/><rect x="-40" y="-110" width="80" height="5" fill="#000" transform="rotate(-12,0,-110)"/><rect x="-40" y="-100" width="80" height="5" fill="#000" transform="rotate(-12,0,-100)"/></g>
+<path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z" fill="none" stroke="#000" stroke-width="2" />
+<rect x="-17" y="-93" width="34" height="8" rx="4" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="22" cy="-124" r="5.5" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<rect x="715" y="446" width="190" height="34" rx="0" fill="#fff" stroke="#000" stroke-width="2.5" />
+<rect x="718" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="723.8" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="729.5" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="735.2" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="741" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="746.8" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="752.5" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="758.2" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="764" y="450" width="4.4" height="26" fill="#000" stroke="#000" stroke-width=".7"/>
+<rect x="769.8" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="775.5" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="781.2" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="787" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="792.8" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="798.5" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="804.2" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="810" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="815.8" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="821.5" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="827.2" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="833" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="838.8" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="844.5" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="850.2" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="856" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="861.8" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="867.5" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="873.2" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="879" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="884.8" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="890.5" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<rect x="896.2" y="450" width="4.4" height="26" fill="#fff" stroke="#000" stroke-width=".7"/>
+<path d="M718,486 L718,491 L768,491 L768,486" fill="none" stroke="#000" stroke-width="1.5" />
+<text x="743" y="505" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#000" >used</text>
+<path d="M772,486 L772,491 L902,491 L902,486" fill="none" stroke="#000" stroke-width="1.5" />
+<text x="837" y="505" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#000" >just along for the ride</text>
+<path d="M798,560.2 L792,578 L814,560.2" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="782" y="516" width="124" height="45.2" rx="17" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M799,561.2 L813,561.2" stroke="#fff" stroke-width="3"/>
+<text x="844" y="534.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000" >Who loaded all</text>
+<text x="844" y="550.1" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000" >these zeros?</text>
+<g transform="translate(766,672) scale(0.95,0.95)">
+<path d="M-14,-2 L-2,-2 Q-11,-2 -9,-9 Q-11,-6 -12,-8 L-14,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<path d="M2,-2 L14,-2 Q23,-2 25,-9 Q19,-6 12,-8 L2,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="-12" y="-15" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="4" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-15" width="8" height="3.5" fill="#000"/>
+<path d="M-13,-60 Q11.5,-50 28,-40" fill="none" stroke="#000" stroke-width="9" />
+<path d="M-13,-60 Q11.5,-50 28,-40" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="28" cy="-40" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M13,-60 Q27.5,-63 34,-66" fill="none" stroke="#000" stroke-width="9" />
+<path d="M13,-60 Q27.5,-63 34,-66" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="34" cy="-66" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-13,-64 L13,-64 L22,-24 L16.5,-18 L11,-24 L5.5,-18 L0,-24 L-5.5,-18 L-11,-24 L-16.5,-18 L-22,-24 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-17.5" y="-44" width="35" height="6" fill="#000"/>
+<rect x="-4" y="-45.5" width="8" height="9" rx="0" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-14,-64 L-9,-58 L-4,-63 L0,-57 L4,-63 L9,-58 L14,-64 Z" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-12,-82 L-27,-91 L-12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M12,-82 L27,-91 L12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="0" cy="-78" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="-3" cy="-80" r="2" fill="#000"/>
+<circle cx="7" cy="-80" r="2" fill="#000"/>
+<circle cx="1.5" cy="-76" r="1.8" fill="#000"/>
+<path d="M-5,-72 Q1,-64 7,-72 Z" fill="#000" stroke="#000" stroke-width="1.2" />
+<clipPath id="hat5"><path d="M-14,-89 Q-8,-112 -22,-124 Q6,-108 14,-89 Z"/></clipPath>
+<path d="M-14,-89 Q-8,-112 -22,-124 Q6,-108 14,-89 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<g clip-path="url(#hat5)"><rect x="-40" y="-120" width="80" height="5" fill="#000" transform="rotate(12,0,-120)"/><rect x="-40" y="-110" width="80" height="5" fill="#000" transform="rotate(12,0,-110)"/><rect x="-40" y="-100" width="80" height="5" fill="#000" transform="rotate(12,0,-100)"/></g>
+<path d="M-14,-89 Q-8,-112 -22,-124 Q6,-108 14,-89 Z" fill="none" stroke="#000" stroke-width="2" />
+<rect x="-17" y="-93" width="34" height="8" rx="4" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="-22" cy="-124" r="5.5" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<path d="M796,592 L834,656" fill="none" stroke="#000" stroke-width="5" />
+<path d="M797,594 L833,655" stroke="#fff" stroke-width="1.6"/>
+<path d="M825,653 L842,646 L858,672 L829,672 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M834,655 L838,671 M840,652 L848,671" fill="none" stroke="#000" stroke-width="1" />
+<text x="866" y="668" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(0,866,663)">0</text>
+<text x="878" y="666" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(20,878,661)">0</text>
+<text x="890" y="669" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(-15,890,664)">0</text>
+<text x="902" y="667" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(10,902,662)">0</text>
+<text x="872" y="654" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(30,872,649)">0</text>
+<text x="885" y="653" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(-20,885,648)">0</text>
+<text x="898" y="654" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(0,898,649)">0</text>
+<text x="880" y="641" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(12,880,636)">0</text>
+<text x="893" y="640" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(-8,893,635)">0</text>
+<text x="888" y="628" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" transform="rotate(20,888,623)">0</text>
+<rect x="0" y="676" width="960" height="84" fill="#000"/>
+<text x="480" y="709" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="bold" text-anchor="middle" fill="#fff" letter-spacing="3">THE PROVED FLOOR</text>
+<text x="480" y="733" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#fff" >no program in the grammar runs below this line</text>
+<circle cx="865.6" cy="696.4" r="1.1" fill="#fff"/>
+<circle cx="707.4" cy="738.3" r="1.6" fill="#fff"/>
+<circle cx="914.9" cy="700.3" r="1.1" fill="#fff"/>
+<circle cx="817.2" cy="687.9" r="1.6" fill="#fff"/>
+<circle cx="114" cy="741.9" r="1.1" fill="#fff"/>
+<circle cx="917.4" cy="685.6" r="1.1" fill="#fff"/>
+<circle cx="200.7" cy="712.3" r="1.1" fill="#fff"/>
+<circle cx="29.1" cy="743.1" r="1.1" fill="#fff"/>
+<circle cx="932.3" cy="688.8" r="1.6" fill="#fff"/>
+<circle cx="239.6" cy="702.7" r="1.6" fill="#fff"/>
+<circle cx="50.9" cy="747.3" r="1.1" fill="#fff"/>
+<circle cx="939" cy="697.1" r="1.1" fill="#fff"/>
+<circle cx="250.4" cy="738.1" r="1.6" fill="#fff"/>
+<circle cx="920" cy="692.1" r="1.6" fill="#fff"/>
+<circle cx="692" cy="745.4" r="1.6" fill="#fff"/>
+<circle cx="106.2" cy="708.6" r="1.1" fill="#fff"/>
+<circle cx="264.6" cy="714.6" r="1.1" fill="#fff"/>
+<circle cx="687.1" cy="694.9" r="1.6" fill="#fff"/>
+<circle cx="27.9" cy="731.9" r="1.6" fill="#fff"/>
+<circle cx="680.7" cy="694.9" r="1.6" fill="#fff"/>
+<circle cx="240" cy="728" r="1.6" fill="#fff"/>
+<circle cx="192.7" cy="723.9" r="1.6" fill="#fff"/>
+<rect x="1" y="1" width="958" height="758" fill="none" stroke="#000" stroke-width="2"/></g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1M2UzMWMyZS0yYTAyLTQyZjctYmYwOC1lZTE2N2Q0Yjg0OTUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOkRuoM3lX1fmsIcPEUeO3IAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3MDA3N2U1Yi05NjYzLTQ4NmQtYjBhYy00ZjI5OTQwYWUzNDVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo5UmJtexembCcnlcO/1AhigAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzz9oQ92kTfICAPyfM0lrCsiEloVPQQRv6p613qq2Xt2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJo5Psmx8G14HFgQx7yps/gAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCBFO8eRJ7s3L9YFdYanruzy0bgC3HE50bKdRu1hCuaf5GRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoAATLTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjUzZTMxYzJlLTJhMDItNDJmNy1iZjA4LWVlMTY3ZDRiODQ5NS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVjNTRiNTEyLWY2MTYtNDY3Ny05YzAzLThjYzQ5Y2IyMmJhMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDPP2hD3aRN8gIA/J8zSWsKyISWhU9BBG/qnrXeqrZe3aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggWspUlKvgv6MVqhD3Oj0ygRwfgBs4yxBQtzQkD07sUemiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg8ZWn1eFTfghGOi8huQKjsGHZQ7uj8TzVZnAet/mjVfJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE5vtw9bbms/TFkgmXHYMa1VOLelqgCOeDdBj8FsLBGnz5qV6K/Y3OV/e5vpwJDh+rY3yN4vSwTwZ/rx847BtjU=</c2pa:manifest></metadata></svg>

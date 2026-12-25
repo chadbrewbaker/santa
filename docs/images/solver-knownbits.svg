@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-labelledby="t" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">A conveyor belt carries a byte through three machines. It starts as eight question marks. After and 15 the top four bits are 0. After plus 48 the top half is 0011. After a shift right by 4 every bit is known: the answer is always 3. An elf at the end is amazed, since nobody ever looked at x.</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+<rect width="960" height="400" fill="#fff"/>
+<text x="22" y="38" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="25" font-weight="bold" text-anchor="start" fill="#000" letter-spacing="1">KNOWN BITS</text>
+<text x="23" y="58" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#000" >follow what is certain, and let the rest stay a question mark</text>
+<rect y="368" width="960" height="32" fill="#000"/>
+<text x="480" y="388" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#fff" xml:space="preserve">santa  tnum</text>
+<path d="M0,363 L960,363" fill="none" stroke="#000" stroke-width="2" />
+<path d="M20,300 L940,300 M20,330 L940,330" fill="none" stroke="#000" stroke-width="3" />
+<path d="M20,300 A15,15 0 0 0 20,330 M940,300 A15,15 0 0 1 940,330" fill="none" stroke="#000" stroke-width="3" />
+<circle cx="34" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="34" cy="315" r="2" fill="#000"/>
+<circle cx="70" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="70" cy="315" r="2" fill="#000"/>
+<circle cx="106" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="106" cy="315" r="2" fill="#000"/>
+<circle cx="142" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="142" cy="315" r="2" fill="#000"/>
+<circle cx="178" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="178" cy="315" r="2" fill="#000"/>
+<circle cx="214" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="214" cy="315" r="2" fill="#000"/>
+<circle cx="250" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="250" cy="315" r="2" fill="#000"/>
+<circle cx="286" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="286" cy="315" r="2" fill="#000"/>
+<circle cx="322" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="322" cy="315" r="2" fill="#000"/>
+<circle cx="358" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="358" cy="315" r="2" fill="#000"/>
+<circle cx="394" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="394" cy="315" r="2" fill="#000"/>
+<circle cx="430" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="430" cy="315" r="2" fill="#000"/>
+<circle cx="466" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="466" cy="315" r="2" fill="#000"/>
+<circle cx="502" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="502" cy="315" r="2" fill="#000"/>
+<circle cx="538" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="538" cy="315" r="2" fill="#000"/>
+<circle cx="574" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="574" cy="315" r="2" fill="#000"/>
+<circle cx="610" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="610" cy="315" r="2" fill="#000"/>
+<circle cx="646" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="646" cy="315" r="2" fill="#000"/>
+<circle cx="682" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="682" cy="315" r="2" fill="#000"/>
+<circle cx="718" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="718" cy="315" r="2" fill="#000"/>
+<circle cx="754" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="754" cy="315" r="2" fill="#000"/>
+<circle cx="790" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="790" cy="315" r="2" fill="#000"/>
+<circle cx="826" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="826" cy="315" r="2" fill="#000"/>
+<circle cx="862" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="862" cy="315" r="2" fill="#000"/>
+<circle cx="898" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="898" cy="315" r="2" fill="#000"/>
+<circle cx="934" cy="315" r="9" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="934" cy="315" r="2" fill="#000"/>
+<rect x="64" y="331" width="12" height="31" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="324" y="331" width="12" height="31" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="614" y="331" width="12" height="31" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="884" y="331" width="12" height="31" rx="0" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="20" y="246" width="136" height="54" rx="0" fill="#fff" stroke="#000" stroke-width="2.4" />
+<path d="M74,246 q-22,-24 -8,-24 q14,2 14,24 q0,-22 14,-24 q14,0 -8,24" fill="#fff" stroke="#000" stroke-width="1.8" />
+<rect x="24" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="32" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="40" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="48" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="56" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="64" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="72" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="80" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="88" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="96" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="104" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="112" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="120" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="128" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="136" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="144" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<text x="88" y="196" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" >any byte x</text>
+<text x="88" y="213" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#000" >256 possible values</text>
+<rect x="166" y="150" width="88" height="150" rx="8" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="174" y="164" width="72" height="34" rx="4" fill="#fff" stroke="#000" stroke-width="1.4" />
+<text x="210" y="187" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">&amp; 15</text>
+<rect x="180" y="240" width="60" height="60" rx="0" fill="#fff" stroke="#000" stroke-width="1.6" />
+<path d="M180,240 L186,254 L192,240 L198,254 L204,240 L210,254 L216,240 L222,254 L228,240 L234,254 L240,240" fill="#000" stroke="#000" stroke-width="1" />
+<circle cx="192" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="210" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="228" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M196,150 L190,126 L230,126 L224,150 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="214" cy="112" r="6" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<circle cx="226" cy="98" r="9" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<rect x="264" y="246" width="136" height="54" rx="0" fill="#fff" stroke="#000" stroke-width="2.4" />
+<path d="M318,246 q-22,-24 -8,-24 q14,2 14,24 q0,-22 14,-24 q14,0 -8,24" fill="#fff" stroke="#000" stroke-width="1.8" />
+<rect x="268" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="276" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="284" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="292" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="300" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="308" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="316" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="324" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="332" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="340" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="348" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="356" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="364" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="372" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="380" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="388" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<text x="332" y="196" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" >x &amp; 15</text>
+<text x="332" y="213" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#000" >16 values</text>
+<rect x="410" y="150" width="88" height="150" rx="8" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="418" y="164" width="72" height="34" rx="4" fill="#fff" stroke="#000" stroke-width="1.4" />
+<text x="454" y="187" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">+ 48</text>
+<rect x="424" y="240" width="60" height="60" rx="0" fill="#fff" stroke="#000" stroke-width="1.6" />
+<path d="M424,240 L430,254 L436,240 L442,254 L448,240 L454,254 L460,240 L466,254 L472,240 L478,254 L484,240" fill="#000" stroke="#000" stroke-width="1" />
+<circle cx="436" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="454" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="472" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M440,150 L434,126 L474,126 L468,150 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="458" cy="112" r="6" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<circle cx="470" cy="98" r="9" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<rect x="508" y="246" width="136" height="54" rx="0" fill="#fff" stroke="#000" stroke-width="2.4" />
+<path d="M562,246 q-22,-24 -8,-24 q14,2 14,24 q0,-22 14,-24 q14,0 -8,24" fill="#fff" stroke="#000" stroke-width="1.8" />
+<rect x="512" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="520" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="528" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="536" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="544" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="552" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">1</text>
+<rect x="560" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="568" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">1</text>
+<rect x="576" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="584" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="592" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="600" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="608" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="616" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<rect x="624" y="260" width="16" height="26" rx="0" fill="#fff" stroke="#000" stroke-width="1.2" />
+<text x="632" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">?</text>
+<text x="576" y="196" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" >... + 48</text>
+<text x="576" y="213" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#000" >16 values</text>
+<rect x="654" y="150" width="88" height="150" rx="8" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="662" y="164" width="72" height="34" rx="4" fill="#fff" stroke="#000" stroke-width="1.4" />
+<text x="698" y="187" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="16" font-weight="bold" text-anchor="middle" fill="#000" xml:space="preserve">>> 4</text>
+<rect x="668" y="240" width="60" height="60" rx="0" fill="#fff" stroke="#000" stroke-width="1.6" />
+<path d="M668,240 L674,254 L680,240 L686,254 L692,240 L698,254 L704,240 L710,254 L716,240 L722,254 L728,240" fill="#000" stroke="#000" stroke-width="1" />
+<circle cx="680" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="698" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<circle cx="716" cy="220" r="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<path d="M684,150 L678,126 L718,126 L712,150 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="702" cy="112" r="6" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<circle cx="714" cy="98" r="9" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<rect x="752" y="246" width="136" height="54" rx="0" fill="#fff" stroke="#000" stroke-width="2.4" />
+<path d="M806,246 q-22,-24 -8,-24 q14,2 14,24 q0,-22 14,-24 q14,0 -8,24" fill="#fff" stroke="#000" stroke-width="1.8" />
+<rect x="756" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="764" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="772" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="780" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="788" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="796" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="804" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="812" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="820" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="828" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="836" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="844" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">0</text>
+<rect x="852" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="860" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">1</text>
+<rect x="868" y="260" width="16" height="26" rx="0" fill="#000" stroke="#000" stroke-width="1.2" />
+<text x="876" y="279" font-family="DejaVu Sans Mono, Menlo, Consolas, monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff" xml:space="preserve">1</text>
+<text x="820" y="196" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#000" >always 3</text>
+<text x="820" y="213" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#000" >nothing left to ask</text>
+<g transform="translate(918,298) scale(0.72,0.72)">
+<path d="M-14,-2 L-2,-2 Q-11,-2 -9,-9 Q-11,-6 -12,-8 L-14,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<path d="M2,-2 L14,-2 Q23,-2 25,-9 Q19,-6 12,-8 L2,-8 Z" fill="#000" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-12" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="-12" y="-15" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-26" width="8" height="18" rx="0" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="4" y="-22" width="8" height="3.5" fill="#000"/>
+<rect x="4" y="-15" width="8" height="3.5" fill="#000"/>
+<path d="M-13,-60 Q-21.5,-78 -22,-96" fill="none" stroke="#000" stroke-width="9" />
+<path d="M-13,-60 Q-21.5,-78 -22,-96" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="-22" cy="-96" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M13,-60 Q19.5,-78 18,-96" fill="none" stroke="#000" stroke-width="9" />
+<path d="M13,-60 Q19.5,-78 18,-96" fill="none" stroke="#fff" stroke-width="5"/>
+<circle cx="18" cy="-96" r="5" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M-13,-64 L13,-64 L22,-24 L16.5,-18 L11,-24 L5.5,-18 L0,-24 L-5.5,-18 L-11,-24 L-16.5,-18 L-22,-24 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="-17.5" y="-44" width="35" height="6" fill="#000"/>
+<rect x="-4" y="-45.5" width="8" height="9" rx="0" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-14,-64 L-9,-58 L-4,-63 L0,-57 L4,-63 L9,-58 L14,-64 Z" fill="#fff" stroke="#000" stroke-width="1.5" />
+<path d="M-12,-82 L-27,-91 L-12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M12,-82 L27,-91 L12,-73 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="0" cy="-78" r="15" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="-3" cy="-80" r="2" fill="#000"/>
+<circle cx="7" cy="-80" r="2" fill="#000"/>
+<circle cx="1.5" cy="-76" r="1.8" fill="#000"/>
+<ellipse cx="1.5" cy="-69.5" rx="2.6" ry="3.2" fill="#000"/>
+<path d="M-5,-85 Q-2,-88 1,-86 M5,-86 Q8,-88 11,-85" fill="none" stroke="#000" stroke-width="1.5" />
+<clipPath id="hat1"><path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z"/></clipPath>
+<path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z" fill="#fff" stroke="#000" stroke-width="2" />
+<g clip-path="url(#hat1)"><rect x="-40" y="-120" width="80" height="5" fill="#000" transform="rotate(-12,0,-120)"/><rect x="-40" y="-110" width="80" height="5" fill="#000" transform="rotate(-12,0,-110)"/><rect x="-40" y="-100" width="80" height="5" fill="#000" transform="rotate(-12,0,-100)"/></g>
+<path d="M-14,-89 Q-8,-112 22,-124 Q6,-108 14,-89 Z" fill="none" stroke="#000" stroke-width="2" />
+<rect x="-17" y="-93" width="34" height="8" rx="4" fill="#fff" stroke="#000" stroke-width="2" />
+<circle cx="22" cy="-124" r="5.5" fill="#fff" stroke="#000" stroke-width="2"/>
+</g>
+<path d="M906,136.2 L914,200 L922,136.2" fill="#fff" stroke="#000" stroke-width="2" />
+<rect x="788" y="92" width="152" height="45.2" rx="17" fill="#fff" stroke="#000" stroke-width="2" />
+<path d="M907,137.2 L921,137.2" stroke="#fff" stroke-width="3"/>
+<text x="864" y="110.5" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000" >It is 3, and nobody</text>
+<text x="864" y="126.1" font-family="Helvetica, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000" >looked at x!</text>
+<path d="M53,110 L67,110" fill="none" stroke="#000" stroke-width="1" />
+<path d="M56.5,103.9 L63.5,116.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M63.5,103.9 L56.5,116.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M115,140 L125,140" fill="none" stroke="#000" stroke-width="1" />
+<path d="M117.5,135.7 L122.5,144.3" fill="none" stroke="#000" stroke-width="1" />
+<path d="M122.5,135.7 L117.5,144.3" fill="none" stroke="#000" stroke-width="1" />
+<path d="M324,110 L336,110" fill="none" stroke="#000" stroke-width="1" />
+<path d="M327,104.8 L333,115.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M333,104.8 L327,115.2" fill="none" stroke="#000" stroke-width="1" />
+<path d="M365,150 L375,150" fill="none" stroke="#000" stroke-width="1" />
+<path d="M367.5,145.7 L372.5,154.3" fill="none" stroke="#000" stroke-width="1" />
+<path d="M372.5,145.7 L367.5,154.3" fill="none" stroke="#000" stroke-width="1" />
+<path d="M563,110 L577,110" fill="none" stroke="#000" stroke-width="1" />
+<path d="M566.5,103.9 L573.5,116.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M573.5,103.9 L566.5,116.1" fill="none" stroke="#000" stroke-width="1" />
+<path d="M595,156 L605,156" fill="none" stroke="#000" stroke-width="1" />
+<path d="M597.5,151.7 L602.5,160.3" fill="none" stroke="#000" stroke-width="1" />
+<path d="M602.5,151.7 L597.5,160.3" fill="none" stroke="#000" stroke-width="1" />
+<g transform="translate(480,362) scale(0.9,0.9)">
+<path d="M-14,0 Q-14,-14 0,-14 Q12,-14 16,-4 L20,-2 L16,0 Z" fill="#fff" stroke="#000" stroke-width="1.6" />
+<circle cx="-2" cy="-15" r="5" fill="#fff" stroke="#000" stroke-width="1.6"/>
+<circle cx="13" cy="-7" r="1.4" fill="#000"/>
+<circle cx="20" cy="-2" r="1.4" fill="#000"/>
+<path d="M18,-3 L26,-6 M18,-2 L26,0" fill="none" stroke="#000" stroke-width="0.7" />
+<path d="M-14,-2 Q-26,-2 -24,-12 Q-22,-18 -30,-18" fill="none" stroke="#000" stroke-width="1.4" />
+</g>
+<rect x="1" y="1" width="958" height="398" fill="none" stroke="#000" stroke-width="2"/></g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkOTI2ZjZjYi1jOWE2LTQwNjUtODhlMS04NmE1NjA1YjMyMGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCPMxNjPFvjL76gKL5ecDxUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmMTkwOTA4NS1jNTA1LTRmM2ItODBmZi1lOGRiYTg3ZjNiNDZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo2Cw/oB+QzJjnaVlUIwIFwQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggSC6T8sTKE2laQgQB7SQDrWBbGAuCOQpSjO9Lha7bPWGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCYDvbGykTyFEJb0cxrh+uEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINAPpUvDEghEJ+EK7j1Xp09K4d+dU9hiG0puNV1feRP6ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWIvZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ5MjZmNmNiLWM5YTYtNDA2NS04OGUxLTg2YTU2MDViMzIwZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRhMTRhMjA3LWI5M2EtNDE5ZC05MjIwLTM0OTVkOGM1OWQxM3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBILpPyxMoTaVpCBAHtJAOtYFsYC4I5ClKM70uFrts9YaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggDbFvOd31FPPa+VoeBeDsEY7Zz0oa5NtnivdCAWkjSw6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggLfmoDsjk8inZE7esOHIWG/9z+rUI+Inrs0QGTnFQzVV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOwTfLixzwJeRW88vQuYddStk9/qvbLAGsvm9SKzUhgpzPDV66s2kAQ2s29Fmbq/6OBJ3EO4Jg4VQpqMkvavg4I=</c2pa:manifest></metadata></svg>

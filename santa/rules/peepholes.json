@@ -1,0 +1,2723 @@
+{
+ "about": "Integer simplifications that compilers leave undone (santa peepholes). AI-assisted (Claude), human review required.",
+ "date": "2026-12-23",
+ "survey": {
+  "files": 2682,
+  "projects": 18,
+  "expressions": 18308
+ },
+ "compilers": [
+  {
+   "name": "LLVM 22.1.8, Apple M2",
+   "flags": "-O2"
+  },
+  {
+   "name": "LLVM 22.1.8, x86-64",
+   "flags": "-O2"
+  },
+  {
+   "name": "GCC 14.2, AArch64",
+   "flags": "-O2"
+  },
+  {
+   "name": "GCC 14.2, x86-64",
+   "flags": "-O2"
+  }
+ ],
+ "entries": [
+  {
+   "id": "round-up-by-padding",
+   "group": "Rounding up to an alignment",
+   "vars": [
+    "m",
+    "x"
+   ],
+   "lhs": "x + (-x & m)",
+   "rhs": "(x + m) & ~m",
+   "pre": "(m & (m + 1)) == 0",
+   "why": "-x & m is the padding up to the next multiple of m + 1. Adding it to x is the same as adding m and clearing the low bits.",
+   "example": {
+    "values": {
+     "m": 7
+    },
+    "bits": 32
+   },
+   "places": 9,
+   "found": [
+    "ffmpeg"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "neg w8, w0",
+      "and w8, w8, #0x7",
+      "add w0, w8, w0"
+     ],
+     [
+      "add w8, w0, #7",
+      "and w0, w8, #0xfffffff8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "andl $7, %eax",
+      "addl %edi, %eax"
+     ],
+     [
+      "leal 7(%rdi), %eax",
+      "andl $-8, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "neg w1, w0",
+      "and w1, w1, 7",
+      "add w0, w1, w0"
+     ],
+     [
+      "add w0, w0, 7",
+      "and w0, w0, -8"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "andl $7, %eax",
+      "addl %edi, %eax"
+     ],
+     [
+      "leal 7(%rdi), %eax",
+      "andl $-8, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "round-up-offset-by-padding",
+   "group": "Rounding up to an alignment",
+   "vars": [
+    "c",
+    "d",
+    "m",
+    "x"
+   ],
+   "lhs": "(x + c) + ((d - x) & m)",
+   "rhs": "(x + c + m) & ~m",
+   "pre": "And((m & (m + 1)) == 0, ((c + d) & m) == 0)",
+   "why": "The padding is for x + c, not for x: d - x and -(x + c) agree in the low bits because c + d is a multiple of the alignment.",
+   "example": {
+    "values": {
+     "c": 4,
+     "d": 4,
+     "m": 7
+    },
+    "bits": 64
+   },
+   "places": 19,
+   "found": [
+    "ffmpeg",
+    "redis"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mov w8, #4",
+      "sub w8, w8, w0",
+      "and x8, x8, #0x7",
+      "add x8, x0, x8",
+      "add x0, x8, #4"
+     ],
+     [
+      "add x8, x0, #11",
+      "and x0, x8, #0xfffffffffffffff8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl $4, %eax",
+      "subl %edi, %eax",
+      "andl $7, %eax",
+      "addq %rdi, %rax",
+      "addq $4, %rax"
+     ],
+     [
+      "leaq 11(%rdi), %rax",
+      "andq $-8, %rax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "mov x1, 4",
+      "sub x1, x1, x0",
+      "and x1, x1, 7",
+      "add x0, x0, 4",
+      "add x0, x1, x0"
+     ],
+     [
+      "add x0, x0, 11",
+      "and x0, x0, -8"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl $4, %eax",
+      "subq %rdi, %rax",
+      "andl $7, %eax",
+      "leaq 4(%rdi,%rax), %rax"
+     ],
+     [
+      "leaq 11(%rdi), %rax",
+      "andq $-8, %rax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "round-up-then-add",
+   "group": "Rounding up to an alignment",
+   "vars": [
+    "c",
+    "e",
+    "m",
+    "x"
+   ],
+   "lhs": "((x + c) & ~m) + e",
+   "rhs": "(x + c + e) & ~m",
+   "pre": "And((m & (m + 1)) == 0, (e & m) == 0)",
+   "why": "Adding a multiple of the alignment leaves the low bits alone, so it can go in before they are cleared.",
+   "example": {
+    "values": {
+     "c": 7,
+     "m": 7,
+     "e": 16
+    },
+    "bits": 32
+   },
+   "places": 19,
+   "found": [
+    "basis",
+    "ffmpeg",
+    "opus"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "add w8, w0, #7",
+      "and w8, w8, #0xfffffff8",
+      "add w0, w8, #16"
+     ],
+     [
+      "add w8, w0, #23",
+      "and w0, w8, #0xfffffff8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "leal 7(%rdi), %eax",
+      "andl $-8, %eax",
+      "addl $16, %eax"
+     ],
+     [
+      "leal 23(%rdi), %eax",
+      "andl $-8, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w0, w0, 7",
+      "and w0, w0, -8",
+      "add w0, w0, 16"
+     ],
+     [
+      "add w0, w0, 23",
+      "and w0, w0, -8"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal 7(%rdi), %eax",
+      "andl $-8, %eax",
+      "addl $16, %eax"
+     ],
+     [
+      "leal 23(%rdi), %eax",
+      "andl $-8, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "bytes-between",
+   "group": "Rounding up to an alignment",
+   "vars": [
+    "c",
+    "x",
+    "y"
+   ],
+   "lhs": "((x - c - y) & -c) + c",
+   "rhs": "(x - y) & -c",
+   "pre": "(c & (c - 1)) == 0",
+   "why": "Taking one step off and putting it back changes nothing once the low bits are cleared. C++ leaves this behind when it works out how many bytes of a vector are left to fill or copy.",
+   "example": {
+    "values": {
+     "c": 4
+    },
+    "bits": 64
+   },
+   "places": 68,
+   "found": [
+    "basis",
+    "llama"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "sub x8, x0, x1",
+      "sub x8, x8, #4",
+      "and x8, x8, #0xfffffffffffffffc",
+      "add x0, x8, #4"
+     ],
+     [
+      "sub x8, x0, x1",
+      "and x0, x8, #0xfffffffffffffffc"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "subq %rsi, %rdi",
+      "leaq -4(%rdi), %rax",
+      "andq $-4, %rax",
+      "addq $4, %rax"
+     ],
+     [
+      "movq %rdi, %rax",
+      "subq %rsi, %rax",
+      "andq $-4, %rax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "sub x0, x0, x1",
+      "sub x0, x0, #4",
+      "and x0, x0, -4",
+      "add x0, x0, 4"
+     ],
+     [
+      "sub x0, x0, x1",
+      "and x0, x0, -4"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "subq %rsi, %rdi",
+      "subq $4, %rdi",
+      "andq $-4, %rdi",
+      "leaq 4(%rdi), %rax"
+     ],
+     [
+      "subq %rsi, %rdi",
+      "movq %rdi, %rax",
+      "andq $-4, %rax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "padding-from-round-up",
+   "group": "Rounding up to an alignment",
+   "vars": [
+    "m",
+    "x"
+   ],
+   "lhs": "((x + m) & ~m) - x",
+   "rhs": "-x & m",
+   "pre": "(m & (m + 1)) == 0",
+   "why": "What rounding up adds is the padding itself.",
+   "example": {
+    "values": {
+     "m": 15
+    },
+    "bits": 32
+   },
+   "places": 9,
+   "found": [
+    "ffmpeg"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "add w8, w0, #15",
+      "and w8, w8, #0xfffffff0",
+      "sub w0, w8, w0"
+     ],
+     [
+      "neg w8, w0",
+      "and w0, w8, #0xf"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "leal 15(%rdi), %eax",
+      "andl $-16, %eax",
+      "subl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "andl $15, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w1, w0, 15",
+      "and w1, w1, -16",
+      "sub w0, w1, w0"
+     ],
+     [
+      "neg w0, w0",
+      "and w0, w0, 15"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal 15(%rdi), %eax",
+      "andl $-16, %eax",
+      "subl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "andl $15, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "twice-minus-sum",
+   "group": "Sums that cancel",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "(x + x) - (x + y)",
+   "rhs": "x - y",
+   "pre": null,
+   "why": "One x cancels. LLVM first turns x + x into a shift, and then no longer sees it.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "lsl w8, w0, #1",
+      "add w9, w1, w0",
+      "sub w0, w8, w9"
+     ],
+     [
+      "sub w0, w0, w1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "addl %edi, %esi",
+      "leal (%rdi,%rdi), %eax",
+      "subl %esi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "subl %esi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "sub w0, w0, w1"
+     ],
+     [
+      "sub w0, w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "subl %esi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "subl %esi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "twice-plus-difference",
+   "group": "Sums that cancel",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "(x + x) + (y - x)",
+   "rhs": "x + y",
+   "pre": null,
+   "why": "The same with the difference the other way round.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 1,
+   "found": [
+    "ffmpeg"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "sub w8, w1, w0",
+      "add w0, w8, w0, lsl #1"
+     ],
+     [
+      "add w0, w1, w0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "subl %edi, %esi",
+      "leal (%rsi,%rdi,2), %eax"
+     ],
+     [
+      "leal (%rdi,%rsi), %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w0, w0, w1"
+     ],
+     [
+      "add w0, w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal (%rdi,%rsi), %eax"
+     ],
+     [
+      "leal (%rdi,%rsi), %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "difference-plus-twice",
+   "group": "Sums that cancel",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "(x - y) + (y + y)",
+   "rhs": "x + y",
+   "pre": null,
+   "why": "One y cancels.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 2,
+   "found": [
+    "ffmpeg"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "sub w8, w0, w1",
+      "add w0, w8, w1, lsl #1"
+     ],
+     [
+      "add w0, w1, w0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "subl %esi, %edi",
+      "leal (%rdi,%rsi,2), %eax"
+     ],
+     [
+      "leal (%rdi,%rsi), %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w0, w1, w0"
+     ],
+     [
+      "add w0, w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal (%rsi,%rdi), %eax"
+     ],
+     [
+      "leal (%rdi,%rsi), %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "add-not-of-sum",
+   "group": "Sums that cancel",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "x + ~(x + y)",
+   "rhs": "~y",
+   "pre": null,
+   "why": "~s is -s - 1, so this is x - x - y - 1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "add w8, w1, w0",
+      "mvn w8, w8",
+      "add w0, w0, w8"
+     ],
+     [
+      "mvn w0, w1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "leal (%rsi,%rdi), %eax",
+      "notl %eax",
+      "addl %edi, %eax"
+     ],
+     [
+      "movl %esi, %eax",
+      "notl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "mvn w0, w1"
+     ],
+     [
+      "mvn w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %esi, %eax",
+      "notl %eax"
+     ],
+     [
+      "movl %esi, %eax",
+      "notl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "add-not-of-twice",
+   "group": "Sums that cancel",
+   "vars": [
+    "x"
+   ],
+   "lhs": "x + ~(x + x)",
+   "rhs": "~x",
+   "pre": null,
+   "why": "x - 2x - 1 is -x - 1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mvn w8, w0, lsl #1",
+      "add w0, w0, w8"
+     ],
+     [
+      "mvn w0, w0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "leal (%rdi,%rdi), %eax",
+      "notl %eax",
+      "addl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "notl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "mvn w0, w0"
+     ],
+     [
+      "mvn w0, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "notl %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "notl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "twice-plus-not",
+   "group": "Sums that cancel",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(x + x) + ~x",
+   "rhs": "x - 1",
+   "pre": null,
+   "why": "2x - x - 1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mvn w8, w0",
+      "add w0, w8, w0, lsl #1"
+     ],
+     [
+      "sub w0, w0, #1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "notl %edi",
+      "leal (%rdi,%rax,2), %eax"
+     ],
+     [
+      "leal -1(%rdi), %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "sub w0, w0, #1"
+     ],
+     [
+      "sub w0, w0, #1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal -1(%rdi), %eax"
+     ],
+     [
+      "leal -1(%rdi), %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "neg-plus-not",
+   "group": "Sums that cancel",
+   "vars": [
+    "x"
+   ],
+   "lhs": "-x + ~x",
+   "rhs": "~(x + x)",
+   "pre": null,
+   "why": "-x - x - 1 is -(2x) - 1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mvn w8, w0",
+      "sub w0, w8, w0"
+     ],
+     [
+      "mvn w0, w0, lsl #1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "notl %eax",
+      "subl %edi, %eax"
+     ],
+     [
+      "leal (%rdi,%rdi), %eax",
+      "notl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "mvn w1, w0",
+      "sub w0, w1, w0"
+     ],
+     [
+      "mvn w0, w0, lsl 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "notl %eax",
+      "subl %edi, %eax"
+     ],
+     [
+      "leal (%rdi,%rdi), %eax",
+      "notl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dec-minus-sum",
+   "group": "Sums that cancel",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "(x - 1) - (x + y)",
+   "rhs": "~y",
+   "pre": null,
+   "why": "x cancels and -y - 1 is left, which is ~y.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "add w8, w1, w0",
+      "mvn w8, w8",
+      "add w0, w0, w8"
+     ],
+     [
+      "mvn w0, w1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "leal (%rsi,%rdi), %eax",
+      "notl %eax",
+      "addl %edi, %eax"
+     ],
+     [
+      "movl %esi, %eax",
+      "notl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "mvn w0, w1"
+     ],
+     [
+      "mvn w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %esi, %eax",
+      "notl %eax"
+     ],
+     [
+      "movl %esi, %eax",
+      "notl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "constants-meet",
+   "group": "Sums that cancel",
+   "vars": [
+    "c",
+    "x",
+    "y"
+   ],
+   "lhs": "(c - x) - (c + y)",
+   "rhs": "-(x + y)",
+   "pre": null,
+   "why": "c cancels, whatever it is.",
+   "example": {
+    "values": {
+     "c": 1
+    },
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mvn w8, w1",
+      "sub w8, w8, w0",
+      "add w0, w8, #1"
+     ],
+     [
+      "add w8, w0, w1",
+      "neg w0, w8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "notl %esi",
+      "subl %edi, %esi",
+      "leal 1(%rsi), %eax"
+     ],
+     [
+      "leal (%rdi,%rsi), %eax",
+      "negl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w0, w0, w1",
+      "neg w0, w0"
+     ],
+     [
+      "add w0, w0, w1",
+      "neg w0, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal (%rdi,%rsi), %eax",
+      "negl %eax"
+     ],
+     [
+      "leal (%rdi,%rsi), %eax",
+      "negl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "add-constant-and-not",
+   "group": "Sums that cancel",
+   "vars": [
+    "c",
+    "x",
+    "y"
+   ],
+   "lhs": "(x + c) + ~y",
+   "rhs": "x + ((c - 1) - y)",
+   "pre": null,
+   "why": "~y is -1 - y, and the -1 goes into the constant.",
+   "example": {
+    "values": {
+     "c": 29403
+    },
+    "bits": 32
+   },
+   "places": 4,
+   "found": [
+    "ffmpeg"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mvn w8, w1",
+      "mov w9, #29403",
+      "add w8, w0, w8",
+      "add w0, w8, w9"
+     ],
+     [
+      "mov w8, #29402",
+      "sub w9, w0, w1",
+      "add w0, w9, w8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "notl %esi",
+      "leal (%rdi,%rsi), %eax",
+      "addl $29403, %eax"
+     ],
+     [
+      "subl %esi, %edi",
+      "leal 29402(%rdi), %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "sub w0, w0, w1",
+      "mov w1, 29402",
+      "add w0, w0, w1"
+     ],
+     [
+      "sub w0, w0, w1",
+      "mov w1, 29402",
+      "add w0, w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "subl %esi, %edi",
+      "leal 29402(%rdi), %eax"
+     ],
+     [
+      "subl %esi, %edi",
+      "leal 29402(%rdi), %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "times-minus-sum",
+   "group": "Sums that cancel",
+   "vars": [
+    "c",
+    "x",
+    "y"
+   ],
+   "lhs": "c * x - (x + y)",
+   "rhs": "(c - 1) * x - y",
+   "pre": null,
+   "why": "One of the c copies of x cancels. With 17 in place of 18 the product is a shift and an addition. Proved for the c of the example at every width: a product with a variable is outside the prover.",
+   "example": {
+    "values": {
+     "c": 18
+    },
+    "bits": 32
+   },
+   "places": 6,
+   "found": [
+    "ffmpeg"
+   ],
+   "fixed": [
+    "c"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mov w8, #18",
+      "add w9, w1, w0",
+      "neg w9, w9",
+      "madd w0, w0, w8, w9"
+     ],
+     [
+      "add w8, w0, w0, lsl #4",
+      "sub w0, w8, w1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "leal (%rdi,%rdi), %eax",
+      "leal (%rax,%rax,8), %eax",
+      "addl %edi, %esi",
+      "subl %esi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "shll $4, %eax",
+      "addl %edi, %eax",
+      "subl %esi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w0, w0, w0, lsl 4",
+      "sub w0, w0, w1"
+     ],
+     [
+      "add w0, w0, w0, lsl 4",
+      "sub w0, w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "sall $4, %eax",
+      "addl %edi, %eax",
+      "subl %esi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "sall $4, %eax",
+      "addl %edi, %eax",
+      "subl %esi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sub-and-diff",
+   "group": "Carries and borrows",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "x - (y & (x - y))",
+   "rhs": "y | (x - y)",
+   "pre": null,
+   "why": "Let d = x - y. Then y + d = (y | d) + (y & d), and y + d is x.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "sub w8, w0, w1",
+      "and w8, w8, w1",
+      "sub w0, w0, w8"
+     ],
+     [
+      "sub w8, w0, w1",
+      "orr w0, w8, w1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "movl %edi, %ecx",
+      "subl %esi, %ecx",
+      "andl %esi, %ecx",
+      "subl %ecx, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "subl %esi, %eax",
+      "orl %esi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "sub w2, w0, w1",
+      "and w2, w2, w1",
+      "sub w0, w0, w2"
+     ],
+     [
+      "sub w0, w0, w1",
+      "orr w0, w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %edx",
+      "movl %edi, %eax",
+      "subl %esi, %edx",
+      "andl %esi, %edx",
+      "subl %edx, %eax"
+     ],
+     [
+      "subl %esi, %edi",
+      "movl %edi, %eax",
+      "orl %esi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sub-or-diff",
+   "group": "Carries and borrows",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "x - (y | (x - y))",
+   "rhs": "y & (x - y)",
+   "pre": null,
+   "why": "The same identity, solved for the other half.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "sub w8, w0, w1",
+      "orr w8, w8, w1",
+      "sub w0, w0, w8"
+     ],
+     [
+      "sub w8, w0, w1",
+      "and w0, w8, w1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "movl %edi, %ecx",
+      "subl %esi, %ecx",
+      "orl %esi, %ecx",
+      "subl %ecx, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "subl %esi, %eax",
+      "andl %esi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "sub w2, w0, w1",
+      "orr w2, w2, w1",
+      "sub w0, w0, w2"
+     ],
+     [
+      "sub w0, w0, w1",
+      "and w0, w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %edx",
+      "movl %edi, %eax",
+      "subl %esi, %edx",
+      "orl %esi, %edx",
+      "subl %edx, %eax"
+     ],
+     [
+      "subl %esi, %edi",
+      "movl %edi, %eax",
+      "andl %esi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "and-minus-sum",
+   "group": "Carries and borrows",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "(x & y) - (x + y)",
+   "rhs": "-(x | y)",
+   "pre": null,
+   "why": "x + y = (x | y) + (x & y).",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "and w8, w1, w0",
+      "add w9, w1, w0",
+      "sub w0, w8, w9"
+     ],
+     [
+      "orr w8, w1, w0",
+      "neg w0, w8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %esi, %eax",
+      "andl %edi, %eax",
+      "addl %edi, %esi",
+      "subl %esi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "orl %esi, %eax",
+      "negl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "and w2, w0, w1",
+      "sub w0, w2, w0",
+      "sub w0, w0, w1"
+     ],
+     [
+      "orr w0, w0, w1",
+      "neg w0, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "andl %esi, %eax",
+      "subl %edi, %eax",
+      "subl %esi, %eax"
+     ],
+     [
+      "orl %esi, %edi",
+      "movl %edi, %eax",
+      "negl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "or-minus-sum",
+   "group": "Carries and borrows",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "(x | y) - (x + y)",
+   "rhs": "-(x & y)",
+   "pre": null,
+   "why": "x + y = (x | y) + (x & y).",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "orr w8, w1, w0",
+      "add w9, w1, w0",
+      "sub w0, w8, w9"
+     ],
+     [
+      "and w8, w1, w0",
+      "neg w0, w8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %esi, %eax",
+      "orl %edi, %eax",
+      "addl %edi, %esi",
+      "subl %esi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "andl %esi, %eax",
+      "negl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "bic w0, w1, w0",
+      "sub w0, w0, w1"
+     ],
+     [
+      "and w0, w0, w1",
+      "neg w0, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "andn %esi, %edi, %eax",
+      "subl %esi, %eax"
+     ],
+     [
+      "andl %esi, %edi",
+      "movl %edi, %eax",
+      "negl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "add-above-mask",
+   "group": "Carries and borrows",
+   "vars": [
+    "k",
+    "m",
+    "x",
+    "y"
+   ],
+   "lhs": "(x | (y & m)) | ((y & ~m) + k)",
+   "rhs": "x | (y + k)",
+   "pre": "And((m & (m + 1)) == 0, (k & m) == 0)",
+   "why": "k has no bits under the mask, so the low part of y never takes part in the addition: it can stay where it is. Without the x in between, LLVM sees it.",
+   "example": {
+    "values": {
+     "m": 72057594037927935,
+     "k": 576460752303423488
+    },
+    "bits": 64
+   },
+   "places": 19,
+   "found": [
+    "basis"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "and x8, x1, #0xffffffffffffff",
+      "orr x8, x8, x0",
+      "and x9, x1, #0xff00000000000000",
+      "mov x10, #576460752303423488",
+      "add x9, x9, x10",
+      "orr x0, x8, x9"
+     ],
+     [
+      "mov x8, #576460752303423488",
+      "add x8, x1, x8",
+      "orr x0, x8, x0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movb $56, %al",
+      "bzhiq %rax, %rsi, %rcx",
+      "orq %rdi, %rcx",
+      "movabsq $-72057594037927936, %rdx",
+      "andq %rsi, %rdx",
+      "movabsq $576460752303423488, %rax",
+      "addq %rdx, %rax",
+      "orq %rcx, %rax"
+     ],
+     [
+      "movabsq $576460752303423488, %rax",
+      "addq %rsi, %rax",
+      "orq %rdi, %rax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "and x2, x1, 72057594037927935",
+      "and x1, x1, -72057594037927936",
+      "orr x0, x2, x0",
+      "mov x3, 576460752303423488",
+      "add x1, x1, x3",
+      "orr x0, x0, x1"
+     ],
+     [
+      "mov x2, 576460752303423488",
+      "add x1, x1, x2",
+      "orr x0, x1, x0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movabsq $-72057594037927936, %rdx",
+      "movabsq $72057594037927935, %rax",
+      "andq %rsi, %rax",
+      "andq %rdx, %rsi",
+      "movabsq $576460752303423488, %rdx",
+      "orq %rdi, %rax",
+      "addq %rdx, %rsi",
+      "orq %rsi, %rax"
+     ],
+     [
+      "movabsq $576460752303423488, %rax",
+      "addq %rsi, %rax",
+      "orq %rdi, %rax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "add-or-neg",
+   "group": "Carries and borrows",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "x + (y | -x)",
+   "rhs": "y & (x - 1)",
+   "pre": null,
+   "why": "y | -x is -x plus the bits of y that -x lacks, and the bits that -x lacks are those of x - 1. With y = x this is LLVM issue 57531.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "neg w8, w0",
+      "orr w8, w1, w8",
+      "add w0, w8, w0"
+     ],
+     [
+      "sub w8, w0, #1",
+      "and w0, w1, w8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "orl %esi, %eax",
+      "addl %edi, %eax"
+     ],
+     [
+      "leal -1(%rdi), %eax",
+      "andl %esi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "neg w2, w0",
+      "orr w2, w2, w1",
+      "add w0, w2, w0"
+     ],
+     [
+      "sub w0, w0, #1",
+      "and w0, w0, w1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "orl %esi, %eax",
+      "addl %edi, %eax"
+     ],
+     [
+      "leal -1(%rdi), %eax",
+      "andl %esi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "neg-or-self",
+   "group": "Carries and borrows",
+   "vars": [
+    "x"
+   ],
+   "lhs": "-(x | -x)",
+   "rhs": "x & -x",
+   "pre": null,
+   "why": "x + -x is 0, and it is also (x | -x) + (x & -x).",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "neg w8, w0",
+      "orr w8, w0, w8",
+      "neg w0, w8"
+     ],
+     [
+      "neg w8, w0",
+      "and w0, w0, w8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "orl %edi, %eax",
+      "negl %eax"
+     ],
+     [
+      "blsil %edi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "neg w1, w0",
+      "orr w0, w1, w0",
+      "neg w0, w0"
+     ],
+     [
+      "neg w1, w0",
+      "and w0, w1, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "orl %edi, %eax",
+      "negl %eax"
+     ],
+     [
+      "blsi %edi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "one-minus-and",
+   "group": "Carries and borrows",
+   "vars": [
+    "x"
+   ],
+   "lhs": "1 - (x & (1 - x))",
+   "rhs": "x | (1 - x)",
+   "pre": null,
+   "why": "x and 1 - x add up to 1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mov w8, #1",
+      "sub w9, w8, w0",
+      "and w9, w9, w0",
+      "sub w0, w8, w9"
+     ],
+     [
+      "mov w8, #1",
+      "sub w8, w8, w0",
+      "orr w0, w8, w0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl $1, %eax",
+      "movl $1, %ecx",
+      "subl %edi, %ecx",
+      "andl %edi, %ecx",
+      "subl %ecx, %eax"
+     ],
+     [
+      "movl $1, %eax",
+      "subl %edi, %eax",
+      "orl %edi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "mov w2, 1",
+      "sub w1, w2, w0",
+      "and w0, w1, w0",
+      "sub w0, w2, w0"
+     ],
+     [
+      "mov w1, 1",
+      "sub w1, w1, w0",
+      "orr w0, w1, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl $1, %eax",
+      "movl %eax, %edx",
+      "subl %edi, %edx",
+      "andl %edi, %edx",
+      "subl %edx, %eax"
+     ],
+     [
+      "movl $1, %eax",
+      "subl %edi, %eax",
+      "orl %edi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dec-add-low-bit",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(x - 1) + (x & 1)",
+   "rhs": "(x - 1) | 1",
+   "pre": null,
+   "why": "x - 1 is even exactly when x is odd, so the addition never carries.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 10,
+   "found": [
+    "basis",
+    "ffmpeg",
+    "stb"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "and w8, w0, #0x1",
+      "add w8, w0, w8",
+      "sub w0, w8, #1"
+     ],
+     [
+      "sub w8, w0, #1",
+      "orr w0, w8, #0x1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "andl $1, %edi",
+      "addl %edi, %eax",
+      "decl %eax"
+     ],
+     [
+      "leal -1(%rdi), %eax",
+      "orl $1, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w0, w0, 1",
+      "and w0, w0, -2",
+      "sub w0, w0, #1"
+     ],
+     [
+      "sub w0, w0, #1",
+      "orr w0, w0, 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal 1(%rdi), %eax",
+      "andl $-2, %eax",
+      "subl $1, %eax"
+     ],
+     [
+      "leal -1(%rdi), %eax",
+      "orl $1, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "inc-add-low-bit",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(x + 1) + (x & 1)",
+   "rhs": "(x + 1) | 1",
+   "pre": null,
+   "why": "The same one step up.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "and w8, w0, #0x1",
+      "add w8, w0, w8",
+      "add w0, w8, #1"
+     ],
+     [
+      "add w8, w0, #1",
+      "orr w0, w8, #0x1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "andl $1, %edi",
+      "addl %edi, %eax",
+      "incl %eax"
+     ],
+     [
+      "leal 1(%rdi), %eax",
+      "orl $1, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w0, w0, 1",
+      "orr w0, w0, 1"
+     ],
+     [
+      "add w0, w0, 1",
+      "orr w0, w0, 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal 1(%rdi), %eax",
+      "orl $1, %eax"
+     ],
+     [
+      "leal 1(%rdi), %eax",
+      "orl $1, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "low-bit-and-inc",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(x & 1) & (x + 1)",
+   "rhs": "0",
+   "pre": null,
+   "why": "x and x + 1 are never both odd.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "add w8, w0, #1",
+      "and w8, w0, w8",
+      "and w0, w8, #0x1"
+     ],
+     [
+      "mov w0, #0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "leal 1(%rdi), %eax",
+      "andl %edi, %eax",
+      "andl $1, %eax"
+     ],
+     [
+      "xorl %eax, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w1, w0, 1",
+      "and w0, w1, w0",
+      "and w0, w0, 1"
+     ],
+     [
+      "mov w0, 0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal 1(%rdi), %eax",
+      "andl %edi, %eax",
+      "andl $1, %eax"
+     ],
+     [
+      "xorl %eax, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "low-bit-and-dec",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(x & 1) & (x - 1)",
+   "rhs": "0",
+   "pre": null,
+   "why": "x and x - 1 are never both odd.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "sub w8, w0, #1",
+      "and w8, w0, w8",
+      "and w0, w8, #0x1"
+     ],
+     [
+      "mov w0, #0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "blsrl %edi, %eax",
+      "andl $1, %eax"
+     ],
+     [
+      "xorl %eax, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "sub w1, w0, #1",
+      "and w0, w1, w0",
+      "and w0, w0, 1"
+     ],
+     [
+      "mov w0, 0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "blsr %edi, %eax",
+      "andl $1, %eax"
+     ],
+     [
+      "xorl %eax, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "and-neg-of-odd",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "x & -(x | 1)",
+   "rhs": "x & 1",
+   "pre": null,
+   "why": "An odd number and its negation share only the lowest bit.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "orr w8, w0, #0x1",
+      "neg w8, w8",
+      "and w0, w0, w8"
+     ],
+     [
+      "and w0, w0, #0x1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "orl $1, %eax",
+      "negl %eax",
+      "andl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "andl $1, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "orr w1, w0, 1",
+      "neg w1, w1",
+      "and w0, w1, w0"
+     ],
+     [
+      "and w0, w0, 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "orl $1, %eax",
+      "negl %eax",
+      "andl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "andl $1, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "or-neg-of-odd",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "x | -(x | 1)",
+   "rhs": "-1",
+   "pre": null,
+   "why": "An odd number and its negation cover every bit between them.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "orr w8, w0, #0x1",
+      "neg w8, w8",
+      "orr w0, w0, w8"
+     ],
+     [
+      "mov w0, #-1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "orl $1, %eax",
+      "negl %eax",
+      "orl %edi, %eax"
+     ],
+     [
+      "movl $-1, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "orr w1, w0, 1",
+      "neg w1, w1",
+      "orr w0, w1, w0"
+     ],
+     [
+      "mov w0, -1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "orl $1, %eax",
+      "negl %eax",
+      "orl %edi, %eax"
+     ],
+     [
+      "movl $-1, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "neg-or-low-bit",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "-x | (x & 1)",
+   "rhs": "-x",
+   "pre": null,
+   "why": "x and -x have the same lowest bit.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "and w8, w0, #0x1",
+      "neg w9, w0",
+      "orr w0, w8, w9"
+     ],
+     [
+      "neg w0, w0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "andl $1, %edi",
+      "orl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "negl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "neg w1, w0",
+      "and w0, w0, 1",
+      "orr w0, w1, w0"
+     ],
+     [
+      "neg w0, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "andl $1, %edi",
+      "negl %eax",
+      "orl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "negl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "neg-and-odd",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "-x & (x | 1)",
+   "rhs": "x & -x",
+   "pre": null,
+   "why": "x and -x have the same lowest bit, so forcing it adds nothing.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "orr w8, w0, #0x1",
+      "neg w9, w0",
+      "and w0, w8, w9"
+     ],
+     [
+      "neg w8, w0",
+      "and w0, w0, w8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "negl %eax",
+      "orl $1, %edi",
+      "andl %edi, %eax"
+     ],
+     [
+      "blsil %edi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "neg w1, w0",
+      "orr w0, w0, 1",
+      "and w0, w1, w0"
+     ],
+     [
+      "neg w1, w0",
+      "and w0, w1, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "orl $1, %edi",
+      "negl %eax",
+      "andl %edi, %eax"
+     ],
+     [
+      "blsi %edi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "sign-from-low-bit",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "1 - 2 * (x & 1)",
+   "rhs": "(x ^ 1) - x",
+   "pre": null,
+   "why": "Flipping the lowest bit adds 1 to an even number and takes 1 from an odd one: +1 or -1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 15,
+   "found": [
+    "ffmpeg"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "ubfiz w8, w0, #1, #1",
+      "mov w9, #1",
+      "sub w0, w9, w8"
+     ],
+     [
+      "eor w8, w0, #0x1",
+      "sub w0, w8, w0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "addl %edi, %edi",
+      "andl $2, %edi",
+      "movl $1, %eax",
+      "subl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "xorl $1, %eax",
+      "subl %edi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "ubfiz w0, w0, 1, 1",
+      "mov w1, 1",
+      "sub w0, w1, w0"
+     ],
+     [
+      "eor w1, w0, 1",
+      "sub w0, w1, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "andl $1, %edi",
+      "movl $1, %eax",
+      "addl %edi, %edi",
+      "subl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "xorl $1, %eax",
+      "subl %edi, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "low-bit-of-xor-sum",
+   "group": "The lowest bit",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "(x ^ (x + y)) & 1",
+   "rhs": "y & 1",
+   "pre": null,
+   "why": "In the lowest bit, addition is xor.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "add w8, w1, w0",
+      "eor w8, w8, w0",
+      "and w0, w8, #0x1"
+     ],
+     [
+      "and w0, w1, #0x1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "leal (%rsi,%rdi), %eax",
+      "xorl %edi, %eax",
+      "andl $1, %eax"
+     ],
+     [
+      "movl %esi, %eax",
+      "andl $1, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w1, w0, w1",
+      "eor w0, w1, w0",
+      "and w0, w0, 1"
+     ],
+     [
+      "and w0, w1, 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal (%rdi,%rsi), %eax",
+      "xorl %edi, %eax",
+      "andl $1, %eax"
+     ],
+     [
+      "movl %esi, %eax",
+      "andl $1, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "low-bit-of-sum-xor",
+   "group": "The lowest bit",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "(x + (x ^ y)) & 1",
+   "rhs": "y & 1",
+   "pre": null,
+   "why": "In the lowest bit, addition is xor.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "eor w8, w1, w0",
+      "add w8, w8, w0",
+      "and w0, w8, #0x1"
+     ],
+     [
+      "and w0, w1, #0x1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "xorl %edi, %esi",
+      "leal (%rsi,%rdi), %eax",
+      "andl $1, %eax"
+     ],
+     [
+      "movl %esi, %eax",
+      "andl $1, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "eor w1, w0, w1",
+      "add w0, w1, w0",
+      "and w0, w0, 1"
+     ],
+     [
+      "and w0, w1, 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "xorl %edi, %esi",
+      "leal (%rsi,%rdi), %eax",
+      "andl $1, %eax"
+     ],
+     [
+      "movl %esi, %eax",
+      "andl $1, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "not-plus-low-bit",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "~x + (x & 1)",
+   "rhs": "-(x | 1)",
+   "pre": null,
+   "why": "x - (x & 1) + 1 is x with its lowest bit set.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mvn w8, w0",
+      "and w9, w0, #0x1",
+      "add w0, w9, w8"
+     ],
+     [
+      "orr w8, w0, #0x1",
+      "neg w0, w8"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "notl %eax",
+      "andl $1, %edi",
+      "addl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "orl $1, %eax",
+      "negl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "and w1, w0, 1",
+      "sub w0, w1, w0",
+      "sub w0, w0, #1"
+     ],
+     [
+      "orr w0, w0, 1",
+      "neg w0, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "andl $1, %eax",
+      "subl %edi, %eax",
+      "subl $1, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "orl $1, %eax",
+      "negl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "odd-minus-inc",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(x | 1) - (x + 1)",
+   "rhs": "-(x & 1)",
+   "pre": null,
+   "why": "They differ only when x is odd, and then by 1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "orr w8, w0, #0x1",
+      "mvn w9, w0",
+      "add w0, w8, w9"
+     ],
+     [
+      "sbfx w0, w0, #0, #1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "orl $1, %eax",
+      "notl %edi",
+      "addl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "andl $1, %eax",
+      "negl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "sbfx x0, x0, 0, 1"
+     ],
+     [
+      "sbfx x0, x0, 0, 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "andl $1, %eax",
+      "negl %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "andl $1, %eax",
+      "negl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "minus-next-odd",
+   "group": "The lowest bit",
+   "vars": [
+    "x"
+   ],
+   "lhs": "x - ((x + 1) | 1)",
+   "rhs": "~(x & 1)",
+   "pre": null,
+   "why": "-1 for an even x, -2 for an odd one.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 0,
+   "found": [],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "add w8, w0, #1",
+      "orr w8, w8, #0x1",
+      "sub w0, w0, w8"
+     ],
+     [
+      "mvn w8, w0",
+      "orr w0, w8, #0xfffffffe"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "leal 1(%rax), %ecx",
+      "orl $1, %ecx",
+      "subl %ecx, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "notl %eax",
+      "orl $-2, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w1, w0, 1",
+      "orr w1, w1, 1",
+      "sub w0, w0, w1"
+     ],
+     [
+      "and w0, w0, 1",
+      "mvn w0, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal 1(%rdi), %edx",
+      "movl %edi, %eax",
+      "orl $1, %edx",
+      "subl %edx, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "andl $1, %eax",
+      "notl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ceil-half",
+   "group": "Shifts and signs",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(x >> 1) + (x & 1)",
+   "rhs": "x - (x >> 1)",
+   "pre": null,
+   "why": "The larger half is the whole less the smaller half. One instruction on AArch64, which shifts inside the subtraction.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 9,
+   "found": [
+    "opus"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "and w8, w0, #0x1",
+      "add w0, w8, w0, asr #1"
+     ],
+     [
+      "sub w0, w0, w0, asr #1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "sarl %eax",
+      "andl $1, %edi",
+      "addl %edi, %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "movl %edi, %ecx",
+      "sarl %ecx",
+      "subl %ecx, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "and w1, w0, 1",
+      "add w0, w1, w0, asr 1"
+     ],
+     [
+      "sub w0, w0, w0, asr 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "movl %edi, %eax",
+      "andl $1, %edi",
+      "sarl %eax",
+      "addl %edi, %eax"
+     ],
+     [
+      "movl %edi, %edx",
+      "movl %edi, %eax",
+      "sarl %edx",
+      "subl %edx, %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "round-to-even-half",
+   "group": "Shifts and signs",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(x + (x & 1)) >> 1",
+   "rhs": "(x + 1) >> 1",
+   "pre": null,
+   "why": "Adding 1 to an even number does not change its half. False for 1-bit words, where 1 is also -1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 20,
+   "found": [
+    "ffmpeg"
+   ],
+   "from": 2,
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "and w8, w0, #0x1",
+      "add w8, w8, w0",
+      "asr w0, w8, #1"
+     ],
+     [
+      "add w8, w0, #1",
+      "asr w0, w8, #1"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "movl %edi, %eax",
+      "andl $1, %eax",
+      "addl %edi, %eax",
+      "sarl %eax"
+     ],
+     [
+      "leal 1(%rdi), %eax",
+      "sarl %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "add w0, w0, 1",
+      "asr w0, w0, 1"
+     ],
+     [
+      "add w0, w0, 1",
+      "asr w0, w0, 1"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "leal 1(%rdi), %eax",
+      "sarl %eax"
+     ],
+     [
+      "leal 1(%rdi), %eax",
+      "sarl %eax"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "not-shifted-in-one",
+   "group": "Shifts and signs",
+   "vars": [
+    "x"
+   ],
+   "lhs": "(~x << 1) | 1",
+   "rhs": "~x - x",
+   "pre": null,
+   "why": "2(-x - 1) + 1 is -2x - 1.",
+   "example": {
+    "values": {},
+    "bits": 32
+   },
+   "places": 24,
+   "found": [
+    "basis",
+    "lua",
+    "redis",
+    "stb"
+   ],
+   "code": {
+    "LLVM 22.1.8, Apple M2": [
+     [
+      "mvn w8, w0",
+      "mov w9, #1",
+      "orr w0, w9, w8, lsl #1"
+     ],
+     [
+      "mvn w8, w0",
+      "sub w0, w8, w0"
+     ]
+    ],
+    "LLVM 22.1.8, x86-64": [
+     [
+      "notl %edi",
+      "leal 1(,%rdi,2), %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "notl %eax",
+      "subl %edi, %eax"
+     ]
+    ],
+    "GCC 14.2, AArch64": [
+     [
+      "mvn w0, w0",
+      "lsl w0, w0, 1",
+      "orr w0, w0, 1"
+     ],
+     [
+      "mvn w1, w0",
+      "sub w0, w1, w0"
+     ]
+    ],
+    "GCC 14.2, x86-64": [
+     [
+      "notl %edi",
+      "leal 1(%rdi,%rdi), %eax"
+     ],
+     [
+      "movl %edi, %eax",
+      "notl %eax",
+      "subl %edi, %eax"
+     ]
+    ]
+   }
+  }
+ ]
+}

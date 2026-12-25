@@ -1,0 +1,48 @@
+[
+ {
+  "name": "day 6: tokens (value, character after)",
+  "day": 6,
+  "note": "VAL32[t] and AFT[t] read together token by token in the walk; W[id] (8 B per light id, random) is separate",
+  "n": {
+   "t": 6000
+  },
+  "fields": {
+   "val": 4,
+   "aft": 1
+  },
+  "narrow": {
+   "val": 2
+  },
+  "accesses": [
+   {
+    "fields": [
+     "val",
+     "aft"
+    ],
+    "kind": "seq",
+    "count": 6000
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "t"
+     ],
+     "fields": [
+      "val"
+     ]
+    },
+    {
+     "index": [
+      "t"
+     ],
+     "fields": [
+      "aft"
+     ]
+    }
+   ]
+  },
+  "measured": "not tried: the proposal (16-bit values) saves a few hundred L1-resident lines a call"
+ }
+]

@@ -1,0 +1,81 @@
+[
+ {
+  "name": "day 3: per-line masks (part 2 sweep)",
+  "day": 3,
+  "note": "LR, LC, LA, LK, LM[8][NLINE][SLOT]: five families, one 48-byte slot per (shift k, line); the sweep goes line by line for each k, reading three families of the same (k, line) together and the other two together. Flattened over (k, line). Counts per call rounded from the profile",
+  "n": {
+   "kl": 2240
+  },
+  "fields": {
+   "LR": 48,
+   "LC": 48,
+   "LA": 48,
+   "LK": 48,
+   "LM": 48
+  },
+  "accesses": [
+   {
+    "fields": [
+     "LR",
+     "LC",
+     "LA"
+    ],
+    "kind": "seq",
+    "count": 2240
+   },
+   {
+    "fields": [
+     "LK",
+     "LM"
+    ],
+    "kind": "seq",
+    "count": 2240
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "kl"
+     ],
+     "fields": [
+      "LR"
+     ]
+    },
+    {
+     "index": [
+      "kl"
+     ],
+     "fields": [
+      "LC"
+     ]
+    },
+    {
+     "index": [
+      "kl"
+     ],
+     "fields": [
+      "LA"
+     ]
+    },
+    {
+     "index": [
+      "kl"
+     ],
+     "fields": [
+      "LK"
+     ]
+    },
+    {
+     "index": [
+      "kl"
+     ],
+     "fields": [
+      "LM"
+     ]
+    }
+   ]
+  },
+  "measured": "no better layout in the closure"
+ }
+]

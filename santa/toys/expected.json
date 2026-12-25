@@ -1,0 +1,259 @@
+{
+ "schema": "santa.toys/1",
+ "note": "The bag of toys (docs/TOYS.md): the command that reruns each claim and the lines its output must contain. AI-assisted (Claude), human review required.",
+ "toys": [
+  {
+   "id": "1",
+   "toy": "Day 6 window mask",
+   "argv": [
+    "search",
+    "day06-clear",
+    "--ops",
+    "avx512",
+    "--max-len",
+    "4"
+   ],
+   "expect": [
+    "length 1: no program",
+    "length 2: no program",
+    "length 3: no program",
+    "shortest: 4 instruction(s)"
+   ],
+   "needs": [
+    "z3"
+   ],
+   "full": true,
+   "note": "about 5 minutes"
+  },
+  {
+   "id": "2",
+   "toy": "D.8 Day 4 conflict test",
+   "argv": [
+    "search",
+    "d04-conflict",
+    "--ops",
+    "scalar",
+    "--max-len",
+    "2"
+   ],
+   "expect": [
+    "length 1: no program",
+    "shortest: 2 instruction(s)",
+    "xor(x, y)",
+    "mul(t0, 0xfe)"
+   ],
+   "needs": [
+    "z3"
+   ]
+  },
+  {
+   "id": "3",
+   "toy": "D.7 Day 3 three-way AND",
+   "argv": [
+    "search",
+    "d03-pair1",
+    "--ops",
+    "scalar",
+    "--max-len",
+    "3"
+   ],
+   "expect": [
+    "length 1: no program",
+    "length 2: no program",
+    "shortest: 3 instruction(s)"
+   ],
+   "needs": [
+    "z3"
+   ]
+  },
+  {
+   "id": "4",
+   "toy": "D.10 Day 5 division by 10",
+   "argv": [
+    "magic",
+    "--div",
+    "10",
+    "--max",
+    "9999",
+    "--width",
+    "16"
+   ],
+   "expect": [
+    "Farey neighbours L = 1/10, R = 1000/9999",
+    "s = 16: 1 multiplier(s): 6554 (multiply-high)"
+   ]
+  },
+  {
+   "id": "5",
+   "toy": "D.9 Day 5 [oct]",
+   "argv": [
+    "swar",
+    "day5-oct",
+    "--prune"
+   ],
+   "expect": [
+    "v*1 + (v>>3)*2 + (v>>6)*20 + (v>>9)*200",
+    "removable: {d3}"
+   ]
+  },
+  {
+   "id": "6",
+   "toy": "D.5 Day 2 carry-less sort key",
+   "argv": [
+    "lanes",
+    "order"
+   ],
+   "expect": [
+    "ascending from some colour: 2: pmul #25, x, pmul x, #25",
+    "descending from some colour: 2: pmul #24, x, pmul x, #24",
+    "ascending from orange: 0 (none)"
+   ]
+  },
+  {
+   "id": "7",
+   "toy": "D.4 Day 2 GF(2) letter map",
+   "argv": [
+    "search",
+    "d02-rot",
+    "--ops",
+    "gf2aff",
+    "--max-len",
+    "1"
+   ],
+   "expect": [
+    "shortest: 1 instruction(s)",
+    "gf2aff("
+   ],
+   "needs": [
+    "z3"
+   ]
+  },
+  {
+   "id": "8",
+   "toy": "Day 2 lap-counting block",
+   "argv": [
+    "lanes",
+    "block"
+   ],
+   "expect": [
+    "2 instructions (every block (exact)): 8 blocks tried, 0 correct",
+    "3 instructions (every block (exact)): 2,642,730 blocks tried, 0 correct",
+    "16 correct",
+    "fewest instructions per block: 4"
+   ]
+  },
+  {
+   "id": "9",
+   "toy": "D.1 Day 1 parse index",
+   "argv": [
+    "search",
+    "d01-id",
+    "--ops",
+    "dot4,add,sub,and",
+    "--max-len",
+    "2"
+   ],
+   "expect": [
+    "length 1: no program",
+    "shortest: 2 instruction(s)",
+    "dot4("
+   ],
+   "needs": [
+    "z3"
+   ]
+  },
+  {
+   "id": "10",
+   "toy": "D.6 Day 2 previous byte across a 512-bit block",
+   "argv": [
+    "shuffle",
+    "search",
+    "--isa",
+    "avx512",
+    "--preset",
+    "prev-byte",
+    "--no-tables"
+   ],
+   "expect": [
+    "shortest: 2 instruction(s) (fixed shuffles only); every shorter length exhausted",
+    "valignq t1, C, P, 7",
+    "vpshldq t2, C, t1, 8",
+    "(3 shortest programs found"
+   ]
+  },
+  {
+   "id": "11a",
+   "toy": "D.14 pair-combining multiplier, 10a + b",
+   "argv": [
+    "pack",
+    "--fields",
+    "0:9,8:9",
+    "--weights",
+    "10,1"
+   ],
+   "expect": [
+    "s = 8: 1 multiplier(s) mod 2^15, exact (every candidate enumerated): 0xa01"
+   ]
+  },
+  {
+   "id": "11b",
+   "toy": "D.14 pair-combining multiplier, 100p + q",
+   "argv": [
+    "pack",
+    "--fields",
+    "0:99,16:99",
+    "--weights",
+    "100,1"
+   ],
+   "expect": [
+    "s = 16: 1 multiplier(s) mod 2^30, exact (every candidate enumerated): 0x640001"
+   ]
+  },
+  {
+   "id": "12",
+   "toy": "D.9 octal in one multiply",
+   "argv": [
+    "pack",
+    "--fields",
+    "0:7,3:7",
+    "--weights",
+    "1,10"
+   ],
+   "expect": [
+    "impossible at EVERY shift and width"
+   ]
+  },
+  {
+   "id": "13",
+   "toy": "D.15 Day 1 format check",
+   "argv": [
+    "swar",
+    "day1-valid",
+    "--prune"
+   ],
+   "expect": [
+    "removable: {X}"
+   ]
+  },
+  {
+   "id": "14",
+   "toy": "D.6 / floor objective",
+   "argv": [
+    "shuffle",
+    "search",
+    "--isa",
+    "avx512",
+    "--preset",
+    "prev-byte",
+    "--max-len",
+    "2",
+    "--objective",
+    "floor"
+   ],
+   "expect": [
+    "least port floor over every program of length <= 2: 1 cycle(s) per use",
+    "optimal over EVERY length"
+   ]
+  }
+ ]
+}

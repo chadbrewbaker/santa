@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "note": "AI-assisted (Claude), human review required. Machine profiles for costkit floorgen. A resource is a pool of pipes with a per-cycle capacity ('cap'); an instruction class uses one slot of each resource it lists (two load slots for a load that splits a cache line, two for LDP). Floors use 'cap'; 'measured' is the best rate costkit portprobe has seen for one op of that resource on its own. A cap is the published figure where there is one, else the measured rate rounded up: a cap below the true capacity would make a floor unsound, a cap above it only makes the floor weaker. Latencies (cycles) are measured by portprobe; they feed the recurrence floor.",
+ "profiles": {
+  "m2": {
+   "arch": "a64",
+   "name": "Apple M2 Ultra performance core (Avalanche), Linux VM on the Mac",
+   "probe": "probe_m2_vm.json",
+   "resources": {
+    "issue":  {"cap": 8, "measured": 7.22, "source": "8-wide decode and rename (Dougall Johnson, Firestorm/Avalanche); measured and.16b + add mixed 1:1"},
+    "simd":   {"cap": 4, "measured": 4.09, "source": "four SIMD pipes; portprobe pairs: and/cnt/uadalp/tbl share one pool of 4"},
+    "simd3": {"cap": 4, "measured": 3.95, "source": "ops reading three vector registers (BSL, BIT, BIF, EOR3, BCAX, MLA, SDOT): up to 4 per cycle (santa timings, 2026-12-23), though EOR3 and BCAX drop to 2 in some runs. The cap was 3 until then (an earlier probe got 2.7), which made these floors too high"},
+    "load":   {"cap": 3, "measured": 2.39, "source": "three load pipes (Dougall Johnson); measured 2.37 for 16-byte loads in L1"},
+    "store":  {"cap": 2, "measured": 2.02, "source": "two store pipes; measured 2.02"},
+    "alu":    {"cap": 6, "measured": 5.86, "source": "six integer ALUs (Dougall Johnson); measured add 5.4-5.9"},
+    "alu2": {"cap": 3, "measured": 2.9, "source": "shifted-operand ALU forms, conditional selects, add with carry: 2.9 per cycle (santa timings, 2026-12-23). The cap was 2 until then, which made these floors too high"},
+    "mul":    {"cap": 2, "measured": 2.03, "source": "two integer multipliers; measured mul 2.03, madd 1.01 (madd also uses mul3)"},
+    "mul3":   {"cap": 1, "measured": 1.01, "source": "MADD/MSUB: measured 1.01 per cycle"},
+    "div":    {"cap": 1, "measured": 0.5, "source": "UDIV/SDIV: measured 0.5 per cycle (cap 1)"},
+    "branch": {"cap": 2, "measured": null, "source": "two branch units (Dougall Johnson); not probed"},
+    "taken":  {"cap": 1, "measured": 0.97, "source": "taken branches the front end follows: one per cycle; measured 1.02-1.04 cycles per taken branch for blocks of 0-7 instructions (experiments/frontend, santa front-end probe on the M2 VM)"}
+   },
+   "latency": {"simd": 2, "simd3": 2, "simd_acc": 3, "simd_mul": 3, "fp": 3, "fma": 4, "addv": 3, "alu": 1, "alu2": 2, "mul": 3, "madd": 3, "div": 7, "load": 3, "vload": 5, "store": 0, "branch": 0},
+   "latency_source": "portprobe on the M2 (probe_m2_vm.json): vector logic/add/cnt/tbl/ext/shift 2, UADALP/ADDV/MUL/UMULL/PMULL/FADD 3, FMLA 4, scalar add 1, add-lsl 2, mul/madd 3, udiv 7, scalar load-to-use 3 (pointer chase through 512 random lines); vector load-to-use 5 is NOT measured (assumed scalar + 2)",
+   "store_forward": {"cycles": 6.5, "measured": true, "source": "santa worst on the M2: Tally's word kernel at 6.50 cycles a record with one ID in every record (book Ch 5: 6.47)"},
+   "branch_penalty": {"cycles": 18.7, "measured": true, "source": "a branch on random bits against the same branch always or never taken (santa timings, 2026-12-23); 13 was assumed until then"}
+  },
+  "xeon": {
+   "arch": "x86",
+   "name": "Intel Xeon with AVX-512 (cloud container, 2 vCPU)",
+   "probe": "probe_xeon_container.json",
+   "resources": {
+    "issue":  {"cap": 6, "measured": 4.94, "source": "rename width at most 6 on any Intel core with AVX-512 VPOPCNTQ; measured vpternlogq.x + add 4.9"},
+    "alu":    {"cap": 5, "measured": 4.99, "source": "integer ALU ports plus vector ports 0, 1, 5 shared (portprobe pair vpternlogq.x + add: partial, 4.9); cap 5"},
+    "vec":    {"cap": 3, "measured": 3.01, "source": "vector ports 0, 1, 5 for 128/256-bit ops: vpand/vpternlogq/vpaddq 3.0 per cycle, one pool (pair vpaddq.x + vpternlogq.x)"},
+    "vec512": {"cap": 2, "measured": 2.02, "source": "512-bit ops on ports 0 and 5: measured 1.9-2.0"},
+    "p5":     {"cap": 1, "measured": 1.01, "source": "port-5-only vector ops: VPOPCNT*, VPSADBW, VPALIGNR, VPERMB, VPCLMULQDQ measured 1.0 per cycle each"},
+    "shuf":   {"cap": 2, "measured": 2.0, "source": "VPSHUFB, shifts, VGF2P8AFFINEQB: measured 2.0 per cycle"},
+    "p1":     {"cap": 1, "measured": 0.96, "source": "IMUL, POPCNT, LZCNT, PEXT: measured 0.9-1.0 per cycle each, IMUL + POPCNT one pool"},
+    "load":   {"cap": 3, "measured": 2.0, "source": "load ports: at most 3 on Intel cores with AVX-512; measured 1.9-2.0 (16 B), 1.67 (64 B); 03/perf/probes/x86pop.c saw 2.43"},
+    "load512": {"cap": 2, "measured": 1.67, "source": "64-byte loads: at most 2 per cycle"},
+    "store":  {"cap": 2, "measured": 1.01, "source": "store data: measured 1.0 per cycle; cap 2"},
+    "branch": {"cap": 2, "measured": null, "source": "branch ports 0 and 6; not probed"},
+    "taken":  {"cap": 2, "measured": 1.95, "source": "taken branches the front end follows: a tight loop's back edge twice per cycle (a 3-instruction loop at 0.51 cycles per iteration); jumps to new addresses at most 0.86 per cycle (the probe: 1.16 cycles per taken branch at best, 4-6 when branches are dense); cap 2 (experiments/frontend)"}
+   },
+   "latency": {"vec": 1, "vec512": 1, "p5": 3, "shuf": 1, "gf": 3, "fp": 2, "fma": 4, "alu": 1, "lea3": 2, "mul": 3, "p1": 3, "mullq": 15, "load": 5, "vload": 7, "store": 0, "branch": 0},
+   "latency_source": "portprobe on the container (probe_xeon_container.json): vector logic/add 1, VPOPCNTQ/VPSADBW/VPCLMULQDQ/VGF2P8AFFINEQB 3, VPMULLQ 15, scalar add 1, 3-operand LEA 2, IMUL/POPCNT/LZCNT/PEXT 3, load-to-use 5 (pointer chase); vector load-to-use 7 is NOT measured (assumed)",
+   "store_forward": {"cycles": 4, "measured": true, "source": "santa worst on the cloud Xeon: 3.7 cycles a record with one ID in every record, rounded up"},
+   "branch_penalty": {"cycles": 26, "measured": true, "source": "instlat on the x86 VM: 25-27 cycles per mispredicted branch"}
+  },
+  "inorder": {
+   "arch": "a64",
+   "model": "inorder",
+   "name": "modeled in-order core (Chapter 5, Theorem 5.3): one instruction at a time, no cache; NOT a real product",
+   "cost": {"alu": 1, "alu2": 1, "store": 1, "load": 2, "vload": 2, "mul": 3, "madd": 3, "div": 12, "simd": 1, "simd3": 1, "simd_acc": 1, "simd_mul": 3, "fp": 3, "fma": 3, "addv": 1, "branch_taken": 3, "branch_not_taken": 1, "call": 3, "ret": 3},
+   "cost_source": "the book's modeled core: 1 cycle per integer operation and store, 2 per load (use stall included), 3 per multiply or multiply-add, 3 per taken branch; 1 per untaken branch; division 12, vector costs and call/ret 3 are this profile's own assumptions",
+   "resources": {
+    "issue":  {"cap": 1, "measured": null, "source": "one instruction per cycle"}
+   },
+   "latency": {"simd": 1, "simd3": 1, "simd_acc": 1, "simd_mul": 3, "fp": 3, "fma": 3, "addv": 1, "alu": 1, "alu2": 1, "mul": 3, "madd": 3, "div": 12, "load": 2, "vload": 2, "store": 1, "branch": 3},
+   "branch_penalty": {"cycles": 0, "measured": false, "source": "no prediction: every taken branch costs its 3 cycles"}
+  }
+ }
+}

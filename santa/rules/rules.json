@@ -1,0 +1,63 @@
+{
+ "schema": "santa.rules/1",
+ "note": "Rewrites as rules with preconditions (santa rules). AI-assisted (Claude), human review required.",
+ "rules": [
+  {
+   "name": "andnot-disjoint",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "lhs": "x & ~y",
+   "rhs": "x",
+   "pre": "(x & y) == 0",
+   "pattern": [
+    "and",
+    "?x",
+    [
+     "not",
+     "?y"
+    ]
+   ],
+   "source": "Day 9 v5 update: toOn = off2 & dm & ~on2 is off2 & dm, since on2 & off2 = 0 on valid tiles (santa bitcare, 2026-12-09)"
+  },
+  {
+   "name": "or-term-masked-out",
+   "vars": [
+    "p",
+    "x",
+    "h"
+   ],
+   "lhs": "(p | x) & h",
+   "rhs": "p & h",
+   "pre": "(x & h) == 0",
+   "pattern": [
+    "and",
+    [
+     "or",
+     "?p",
+     "?x"
+    ],
+    "?h"
+   ],
+   "source": "Day 1 format check: (X + A) | (X - B) | X tested against the flag bits H; X never has a flag bit set (ASCII), so the third term goes (santa swar day1-valid --prune, 2026-12-07)"
+  },
+  {
+   "name": "oct-masks-resolved",
+   "vars": [
+    "v"
+   ],
+   "lhs": "v + 2 * (LShR(v, 3) & 7) + 36 * (LShR(v, 6) & 7) + 488 * (LShR(v, 9) & 7)",
+   "rhs": "v + 2 * LShR(v, 3) + 20 * LShR(v, 6) + 200 * LShR(v, 9)",
+   "pre": "ULT(v, 4096)",
+   "pattern": null,
+   "semantic": true,
+   "widths": [
+    16,
+    32,
+    64
+   ],
+   "source": "Day 5 [oct]: every mask removed, the constants re-solved (santa swar day5-oct --prune, 2026-12-07)"
+  }
+ ]
+}

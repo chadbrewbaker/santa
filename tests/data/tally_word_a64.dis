@@ -1,0 +1,39 @@
+
+/tmp/tw.o:     file format elf64-littleaarch64
+
+
+Disassembly of section .text:
+
+0000000000000000 <word>:
+   0:	a9be7bfd 	stp	x29, x30, [sp, #-32]!
+   4:	910003fd 	mov	x29, sp
+   8:	a90153f3 	stp	x19, x20, [sp, #16]
+   c:	aa0103f4 	mov	x20, x1
+  10:	aa0003f3 	mov	x19, x0
+  14:	52800001 	mov	w1, #0x0                   	// #0
+  18:	aa0203e0 	mov	x0, x2
+  1c:	d281f402 	mov	x2, #0xfa0                 	// #4000
+  20:	94000000 	bl	0 <memset>
+  24:	b4000294 	cbz	x20, 74 <word+0x74>
+  28:	aa0003e5 	mov	x5, x0
+  2c:	8b140a62 	add	x2, x19, x20, lsl #2
+  30:	aa1303e0 	mov	x0, x19
+  34:	52800c87 	mov	w7, #0x64                  	// #100
+  38:	128299e6 	mov	w6, #0xffffeb30            	// #-5328
+  3c:	d503201f 	nop
+  40:	b8404404 	ldr	w4, [x0], #4
+  44:	12001c81 	and	w1, w4, #0xff
+  48:	d3483c83 	ubfx	x3, x4, #8, #8
+  4c:	d3505c84 	ubfx	x4, x4, #16, #8
+  50:	0b030863 	add	w3, w3, w3, lsl #2
+  54:	1b071021 	madd	w1, w1, w7, w4
+  58:	0b0304c3 	add	w3, w6, w3, lsl #1
+  5c:	0b030021 	add	w1, w1, w3
+  60:	b86178a3 	ldr	w3, [x5, x1, lsl #2]
+  64:	11000463 	add	w3, w3, #0x1
+  68:	b82178a3 	str	w3, [x5, x1, lsl #2]
+  6c:	eb00005f 	cmp	x2, x0
+  70:	54fffe81 	b.ne	40 <word+0x40>  // b.any
+  74:	a94153f3 	ldp	x19, x20, [sp, #16]
+  78:	a8c27bfd 	ldp	x29, x30, [sp], #32
+  7c:	d65f03c0 	ret

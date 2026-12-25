@@ -1,0 +1,55 @@
+[
+ {
+  "name": "day 9: board rows (v9: bit rows)",
+  "day": 9,
+  "note": "v9 keeps each row as one or two 64-bit words per property and sweeps rows in order; per row it reads the open, horizontal and vertical words together",
+  "n": {
+   "row": 140
+  },
+  "fields": {
+   "open": 8,
+   "hz": 8,
+   "vt": 8
+  },
+  "accesses": [
+   {
+    "fields": [
+     "open",
+     "hz",
+     "vt"
+    ],
+    "kind": "seq",
+    "count": 1400
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "row"
+     ],
+     "fields": [
+      "open"
+     ]
+    },
+    {
+     "index": [
+      "row"
+     ],
+     "fields": [
+      "hz"
+     ]
+    },
+    {
+     "index": [
+      "row"
+     ],
+     "fields": [
+      "vt"
+     ]
+    }
+   ]
+  },
+  "measured": "no better layout in the closure"
+ }
+]

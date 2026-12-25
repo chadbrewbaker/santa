@@ -1,0 +1,109 @@
+[
+ {
+  "name": "day 7: the name hash",
+  "day": 7,
+  "note": "HKEY (8 B), HVAL (2 B), HGEN (4 B) over 4,096 slots; every probe reads HGEN and HKEY, a hit HVAL. About 3 lookups per line, 824 lines",
+  "n": {
+   "slot": 4096
+  },
+  "fields": {
+   "key": 8,
+   "val": 2,
+   "gen": 4
+  },
+  "accesses": [
+   {
+    "fields": [
+     "gen",
+     "key",
+     "val"
+    ],
+    "kind": "rand",
+    "count": 2500
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "slot"
+     ],
+     "fields": [
+      "key"
+     ]
+    },
+    {
+     "index": [
+      "slot"
+     ],
+     "fields": [
+      "val"
+     ]
+    },
+    {
+     "index": [
+      "slot"
+     ],
+     "fields": [
+      "gen"
+     ]
+    }
+   ]
+  },
+  "measured": "-DD7_HAOS (one 16-byte slot): part 1 1.0011x (12 of 25), part 2 0.9956x (19 of 25) on the M2 (job 4105): not worth it; the lookups are about 2 us of a 9 us part"
+ },
+ {
+  "name": "day 7: the line records",
+  "day": 7,
+  "note": "rec R[NL] = {n, a, b, kind, x, y}, 4 B each; the worklist reads n, a, b, kind per visit, x and y when solved",
+  "n": {
+   "line": 824
+  },
+  "fields": {
+   "n": 4,
+   "a": 4,
+   "b": 4,
+   "kind": 4,
+   "x": 4,
+   "y": 4
+  },
+  "accesses": [
+   {
+    "fields": [
+     "n",
+     "a",
+     "b",
+     "kind"
+    ],
+    "kind": "rand",
+    "count": 2500
+   },
+   {
+    "fields": [
+     "x",
+     "y"
+    ],
+    "kind": "rand",
+    "count": 1600
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "line"
+     ],
+     "fields": [
+      "n",
+      "a",
+      "b",
+      "kind",
+      "x",
+      "y"
+     ]
+    }
+   ]
+  },
+  "measured": "not tried: the proposal (x, y apart) is 0.84x of an L1-resident 20 KB array's lines"
+ }
+]

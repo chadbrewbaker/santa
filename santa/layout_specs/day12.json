@@ -1,0 +1,124 @@
+[
+ {
+  "name": "day 12: the min-plus programs (OPS)",
+  "day": 12,
+  "note": "Op {dst, x, y, set}, 4 B each; 6,100 operations swept 8 times per call (48,980); slot numbers fit 16 bits whenever a room has fewer than 65,536 slots (checked when compiling, else the 32-bit form)",
+  "n": {
+   "op": 6100
+  },
+  "fields": {
+   "dst": 4,
+   "x": 4,
+   "y": 4,
+   "set": 4
+  },
+  "narrow": {
+   "dst": 2,
+   "x": 2,
+   "y": 2,
+   "set": 1
+  },
+  "accesses": [
+   {
+    "fields": [
+     "dst",
+     "x",
+     "y",
+     "set"
+    ],
+    "kind": "seq",
+    "count": 48980
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "op"
+     ],
+     "fields": [
+      "dst",
+      "x",
+      "y",
+      "set"
+     ]
+    }
+   ]
+  },
+  "measured": "v13 (8-byte ops, 16-bit terms): 0.9987x v11 on the M2, 14 of 25 (job 4103): not worth it. The op loop is bound by its dependent loads, not by the 98 KB it streams from L1/L2"
+ },
+ {
+  "name": "day 12: edge terms (TERMS)",
+  "day": 12,
+  "note": "each contracted edge's terms: indices child * 16 + x * 4 + y < 1,536, always 16 bits; swept per level (32,975 + 2 x 9,827 per call)",
+  "n": {
+   "term": 6500
+  },
+  "fields": {
+   "term": 4
+  },
+  "narrow": {
+   "term": 2
+  },
+  "accesses": [
+   {
+    "fields": [
+     "term"
+    ],
+    "kind": "seq",
+    "count": 52629
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "term"
+     ],
+     "fields": [
+      "term"
+     ]
+    }
+   ]
+  },
+  "measured": "in v13 with the ops: no measurable change (job 4103)"
+ },
+ {
+  "name": "day 12: child ways (WAYS)",
+  "day": 12,
+  "note": "Ways {n, y[3], w[3]}: the builder reads n and y for each of 22,138 live doors; w is used only by the search versions",
+  "n": {
+   "rd": 144
+  },
+  "fields": {
+   "n": 1,
+   "y": 3,
+   "w": 24
+  },
+  "accesses": [
+   {
+    "fields": [
+     "n",
+     "y"
+    ],
+    "kind": "rand",
+    "count": 22138
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "rd"
+     ],
+     "fields": [
+      "n",
+      "y",
+      "w"
+     ]
+    }
+   ]
+  },
+  "measured": "no better layout in the closure"
+ }
+]

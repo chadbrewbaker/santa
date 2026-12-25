@@ -1,0 +1,112 @@
+[
+ {
+  "name": "day 11: tree nodes N5",
+  "day": 11,
+  "note": "1,698 nodes per call (README). A cut reads, per level, both children's hulls, a, b and one side's map: 3,098 levels; joins read the children's lo, hi, cnt and append a node. lo = min(la, lb) and hi = max(ha, hb) (a leaf has la = lb = lo, ha = hb = hi)",
+  "n": {
+   "node": 1698
+  },
+  "fields": {
+   "lo": 8,
+   "hi": 8,
+   "la": 8,
+   "ha": 8,
+   "lb": 8,
+   "hb": 8,
+   "ta": 8,
+   "tb": 8,
+   "cnt": 8,
+   "a": 4,
+   "b": 4,
+   "sa": 4,
+   "sb": 4
+  },
+  "narrow": {
+   "sa": 1,
+   "sb": 1
+  },
+  "derived": {
+   "lo": [
+    "la",
+    "lb"
+   ],
+   "hi": [
+    "ha",
+    "hb"
+   ]
+  },
+  "accesses": [
+   {
+    "fields": [
+     "lo",
+     "hi",
+     "la",
+     "ha",
+     "lb",
+     "hb",
+     "a",
+     "b",
+     "sa",
+     "sb",
+     "ta",
+     "tb"
+    ],
+    "kind": "rand",
+    "count": 3098
+   },
+   {
+    "fields": [
+     "lo",
+     "hi",
+     "cnt"
+    ],
+    "kind": "rand",
+    "count": 3000
+   },
+   {
+    "fields": [
+     "lo",
+     "hi",
+     "la",
+     "ha",
+     "lb",
+     "hb",
+     "ta",
+     "tb",
+     "cnt",
+     "a",
+     "b",
+     "sa",
+     "sb"
+    ],
+    "kind": "seq",
+    "count": 1698
+   }
+  ],
+  "current": {
+   "arrays": [
+    {
+     "index": [
+      "node"
+     ],
+     "fields": [
+      "lo",
+      "hi",
+      "la",
+      "ha",
+      "lb",
+      "hb",
+      "ta",
+      "tb",
+      "cnt",
+      "a",
+      "b",
+      "sa",
+      "sb"
+     ]
+    }
+   ]
+  },
+  "measured": "v9 (no stored lo/hi, cnt apart, one 64-byte line per node): 0.982x v7 on the M2, 23 of 25 rounds (santa tune, job 4102); kept on AArch64. On the cloud Xeon its time swings 28-45 us with code placement alone, never below v7, so x86-64 keeps v7"
+ }
+]

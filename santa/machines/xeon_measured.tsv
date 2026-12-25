@@ -1,0 +1,31 @@
+# AI-assisted (Claude), human review required. Xeon (cloud VM, Sapphire Rapids class) measured latency and
+# reciprocal throughput in core cycles (TSC 0.704 ticks per cycle, from a dependent add chain), against llvm-mca's
+# sapphirerapids (spr) and icelake-server (icx) models. Source: docs/TASKGRAPH4.md N67 (experiments/taskgraph4/n67).
+form	measured_lat	measured_rthru	spr_lat	spr_rthru	icx_lat	icx_rthru
+packuswb_x	2.89	1.02	3	1.00	3	1.00
+vpackuswb_y	2.98	1.05	3	1.00	3	1.00
+vpackuswb_z	2.98	1.03	3	1.00	3	1.00
+pshufb_x	1.09	0.53	1	0.50	1	0.50
+vpshufb_y	1.09	0.53	1	0.50	1	0.50
+vpshufb_z	1.03	1.03	1	1.00	1	1.00
+punpcklbw_x	1.11	0.54	1	0.50	1	0.50
+vpunpcklbw_y	1.01	0.53	1	0.50	1	0.50
+vpermq_y	2.98	1.08	3	1.00	3	1.00
+vpermq_z	2.99	1.07	3	1.00	3	1.00
+vpermd_y	2.98	1.04	3	1.00	3	1.00
+vpermd_z	2.98	1.03	3	1.00	3	1.00
+vpermb_z	2.98	1.03	3	1.00	3	1.00
+vpermt2b_z	4.13	2.11	5	2.00	3	1.00
+vpermi2b_z	4.81	2.13	5	2.00	3	1.00
+vperm2i128_y	2.98	1.01	3	1.00	3	1.00
+vinserti128_y	2.98	0.99	3	1.00	3	1.00
+pmaddubsw_x	4.97	0.65	5	0.50	5	0.50
+vpmaddubsw_y	4.97	0.65	5	0.50	5	0.50
+pmulhrsw_x	4.97	0.65	5	0.50	5	0.50
+vpmulhrsw_y	4.97	0.65	5	0.50	5	0.50
+paddw_x	0.99	0.34	1	0.33	1	0.33
+vpaddw_y	1.03	0.33	1	0.33	1	0.33
+vpaddw_z	0.99	0.52	1	0.50	1	0.33
+pavgb_x	1.03	0.51	1	0.50	1	0.50
+psrlw_x	0.99	0.50	1	0.50	1	0.50
+vpsrlw_y	0.96	0.50	1	0.50	1	0.50
